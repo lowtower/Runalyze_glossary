@@ -16,16 +16,6 @@
         <target state="translated">Absolute Werte von ATL sind schwer zu interpretieren, da die bevorzugten Werte von Athlet zu Athlet je nach aktuellem Niveau variieren. Anstatt absolute Werte anzuzeigen, verwendet Runalyze den dauerhaften maximalen ATL, um den aktuellen ATL in Prozent auszudrücken. Auf diese Weise sind die ATL-Werte immer relativ zum Maximum des Athleten. Wenn ein Athlete schon im Übertraining war ist das wiederholte Erreichen von 100% ATL nicht empfohlen.</target>
         <jms:reference-file line="18">/../../../../../../../../../vendor/runalyze/glossary/Resources/views/topics/atl.html.twig</jms:reference-file>
       </trans-unit>
-      <trans-unit id="53c7483dac7565be1b8b8e2e81cef044c6d03a59" resname="Actual Training Load" approved="yes">
-        <source>Actual Training Load</source>
-        <target state="translated">Aktuelle Trainigsbelastung</target>
-        <jms:reference-file line="7">/../../../../../../../../../vendor/runalyze/glossary/Resources/views/topics/atl.html.twig</jms:reference-file>
-      </trans-unit>
-      <trans-unit id="99244cf9be797f20de3395e653a4c992f9665c01" resname="Actual Training Load represents your current degree of fatigue, being an exponentially weighted average of your training load (i.e. %trimp%) over a period of 7 days by default." approved="yes">
-        <source>Actual Training Load represents your current degree of fatigue, being an exponentially weighted average of your training load (i.e. %trimp%) over a period of 7 days by default.</source>
-        <target state="translated">Die tatsächliche Trainingsbelastung stellt Ihren aktuellen Ermüdungsgrad dar und ist ein exponentiell gewichteter Durchschnitt Ihrer Trainingsbelastung (d.h. %trimp%) über einen Zeitraum von standardmäßig 7 Tagen.</target>
-        <jms:reference-file line="12">/../../../../../../../../../vendor/runalyze/glossary/Resources/views/topics/atl.html.twig</jms:reference-file>
-      </trans-unit>
       <trans-unit id="2935762a5ed0e4456dc04618a7df1a75d718ff6f" resname="As absolute heart rates may relate to different intensities depending on the maximum, all heart rate related calculations are based on relative heart rates and thus require an appropriate maximum heart rate to be given." approved="yes">
         <source>As absolute heart rates may relate to different intensities depending on the maximum, all heart rate related calculations are based on relative heart rates and thus require an appropriate maximum heart rate to be given.</source>
         <target state="translated">Da sich absolute Herzfrequenzen je nach Maximum auf unterschiedliche Intensitäten beziehen können, basieren alle herzfrequenzbezogenen Berechnungen auf relativen Herzfrequenzen und erfordern daher eine entsprechende maximale Herzfrequenz.</target>
@@ -48,7 +38,7 @@
       </trans-unit>
       <trans-unit id="6dc0f2814c3ef39ad1d1778662a1b7e4463ee1e5" resname="Chronic Training Load">
         <source>Chronic Training Load</source>
-        <target>Chronic Training Load</target>
+        <target>Chronische Trainingsbelastung</target>
         <jms:reference-file line="7">/../../../../../../../../../vendor/runalyze/glossary/Resources/views/topics/ctl.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="ade055974a1a9eeda24b67ac6c97024df419257d" resname="Chronic Training Load represents your current degree of fitness, being an exponentially weighted average of your training load (i.e. %trimp%) over a period of 42 days by default." approved="yes">
@@ -397,7 +387,7 @@
       </trans-unit>
       <trans-unit id="ab9befa1884e79e7f468db3414c28f6f836c84bb" resname="Suggestion">
         <source>Suggestion</source>
-        <target>Suggestion</target>
+        <target>Empfehlung</target>
         <jms:reference-file line="32">/../../../../../../../../../vendor/runalyze/glossary/Resources/views/topics/training_effect.html.twig</jms:reference-file>
         <jms:reference-file line="37">/../../../../../../../../../vendor/runalyze/glossary/Resources/views/topics/training_effect.html.twig</jms:reference-file>
       </trans-unit>
@@ -466,8 +456,8 @@
         <target state="translated">Dieser Wert soll ein starker Indikator für parasympathische Aktivität sein und große Werte deuten daher auf einen besseren Erholungszustand hin.</target>
         <jms:reference-file line="19">/../../../../../../../../../vendor/runalyze/glossary/Resources/views/topics/hrv.html.twig</jms:reference-file>
       </trans-unit>
-      <trans-unit id="5613417135d3b5d272a11fdb4009ff84f9e8b3ed" resname="To calculate the marathon shape, the kilometers made a week aswell as every single run according to length are looked at. Other physical activities (e.g. cycling) are not going to be considered. The target is set to a calculated value according to the athlete's current best possible marathon time, based on the VO2max. The kilometers and the distance of the weekly long run are derived from typical marathon training plans. " approved="yes">
-        <source>To calculate the marathon shape, the kilometers made a week aswell as every single run according to length are looked at. Other physical activities (e.g. cycling) are not going to be considered. The target is set to a calculated value according to the athlete's current best possible marathon time, based on the VO2max. The kilometers and the distance of the weekly long run are derived from typical marathon training plans. </source>
+      <trans-unit id="5613417135d3b5d272a11fdb4009ff84f9e8b3ed" resname="To calculate the marathon shape, the kilometers made a week aswell as every single run according to length are looked at. Other physical activities (e.g. cycling) are not going to be considered. The target is set to a calculated value according to the athlete's current best possible marathon time, based on the VO2max. The kilometers and the distance of the weekly long run are derived from typical marathon training plans." approved="yes">
+        <source>To calculate the marathon shape, the kilometers made a week aswell as every single run according to length are looked at. Other physical activities (e.g. cycling) are not going to be considered. The target is set to a calculated value according to the athlete's current best possible marathon time, based on the VO2max. The kilometers and the distance of the weekly long run are derived from typical marathon training plans.</source>
         <target state="translated">Zur Berechnung der Marathonform werden die Kilometer pro Woche sowie jeder einzelne Lauf nach Länge betrachtet. Andere körperliche Aktivitäten (z.B. Radfahren) werden nicht berücksichtigt. Das Ziel wird auf einen berechneten Wert entsprechend der aktuell bestmöglichen Marathonzeit des Athleten, basierend auf dem VO2max, gesetzt. Die Kilometer und die Distanz des wöchentlichen Langlaufs ergeben sich aus typischen Marathon-Trainingsplänen.</target>
         <jms:reference-file line="12">/../../../../../../../../../vendor/runalyze/glossary/Resources/views/topics/marathon_shape.html.twig</jms:reference-file>
       </trans-unit>
@@ -531,6 +521,54 @@
         <target state="translated">pro Woche</target>
         <jms:reference-file line="32">/../../../../../../../../../vendor/runalyze/glossary/Resources/views/topics/training_effect.html.twig</jms:reference-file>
         <jms:reference-file line="37">/../../../../../../../../../vendor/runalyze/glossary/Resources/views/topics/training_effect.html.twig</jms:reference-file>
+      </trans-unit>
+      <trans-unit id="5dd08911348c90b8c8633303b0d533d330c133f9" resname="Acute Training Load represents your current degree of fatigue, being an exponentially weighted average of your training load (i.e. %trimp%) over a period of 7 days by default.">
+        <source>Acute Training Load represents your current degree of fatigue, being an exponentially weighted average of your training load (i.e. %trimp%) over a period of 7 days by default.</source>
+        <target>Die akute Trainingsbelastung stellt deinen aktuellen Ermüdungsgrad dar und ist ein exponentiell gewichteter Durchschnitt deiner Trainingsbelastung (d.h. %trimp%) über einen Zeitraum von standardmäßig 7 Tagen.</target>
+      </trans-unit>
+      <trans-unit id="b42bfaff08222b8d836737aed7327cdde5171bcd" resname="Groundcontact time balance">
+        <source>Groundcontact time balance</source>
+        <target>Balance der Bodenkontaktzeit</target>
+      </trans-unit>
+      <trans-unit id="62a50f57eeadc3f643862cf1d015ada0766044ac" resname="Efficiency Index">
+        <source>Efficiency Index</source>
+        <target>Effizienzindex</target>
+      </trans-unit>
+      <trans-unit id="f7d79c8b33f61de8eed293ddaa19797db30b9a5d" resname="Running Effectiveness">
+        <source>Running Effectiveness</source>
+        <target>Laufeffektivität</target>
+      </trans-unit>
+      <trans-unit id="d0bb1fed4812f2463d83f98d40f632f980824d8e" resname="Efficiency Index (EI) that expresses the speed per watt of a runner. A higher value means a higher running efficiency.">
+        <source>Efficiency Index (EI) that expresses the speed per watt of a runner. A higher value means a higher running efficiency.</source>
+        <target>Der Effizienzindex (EI) gibt die Geschwindigkeit eines Läufers pro Watt an. Ein höherer Wert bedeutet eine höhere Laufeffizienz.</target>
+      </trans-unit>
+      <trans-unit id="59f38b7f4667fc2d0106fd0563de95a24e97caa3" resname="Running Effectiveness (RE) is a metric introduced by Dr. Andrew Coggan calculated as the ratio of speed to power. The greater its value, the more 'effective' the runner is at converting external power into speed. Novice or fatigue runners may have lower values since they do not travel as fast for a given power output or must generate more power to achieve the same speed.">
+        <source>Running Effectiveness (RE) is a metric introduced by Dr. Andrew Coggan calculated as the ratio of speed to power. The greater its value, the more 'effective' the runner is at converting external power into speed. Novice or fatigue runners may have lower values since they do not travel as fast for a given power output or must generate more power to achieve the same speed.</source>
+        <target>Die Laufeffektivität (Running Effectiveness, RE) ist eine von Dr. Andrew Coggan eingeführte Kennzahl, die als Verhältnis von Geschwindigkeit zu Leistung berechnet wird. Je größer der Wert, desto 'effektiver' setzt der Läufer äußere Leistung in Geschwindigkeit um. Anfänger oder ermüdete Läufer können niedrigere Werte haben, da sie bei gleicher Leistung langsamer sind oder für die gleiche Geschwindigkeit mehr Leistung aufbringen müssen.</target>
+      </trans-unit>
+      <trans-unit id="6437b7bf655854909262d5f53fbe3bc7a6665b48" resname="Rating">
+        <source>Rating</source>
+        <target>Bewertung</target>
+      </trans-unit>
+      <trans-unit id="3e975299d471b12e9a5be9daefeed02bb9ce70ba" resname="On flat terrain with good running conditions.">
+        <source>On flat terrain with good running conditions.</source>
+        <target>Auf flachem Gelände bei guten Laufbedingungen.</target>
+      </trans-unit>
+      <trans-unit id="8193a173e3d9d190b0a382c9d79f70ceea3ad0ab" resname="below average">
+        <source>below average</source>
+        <target>unterdurchschnittlich</target>
+      </trans-unit>
+      <trans-unit id="5d921e060449158438268e385d944642a95df5af" resname="near average">
+        <source>near average</source>
+        <target>durchschnittlich</target>
+      </trans-unit>
+      <trans-unit id="fc19318dd13128ce14344d066510a982269c241b" resname="good">
+        <source>good</source>
+        <target>gut</target>
+      </trans-unit>
+      <trans-unit id="e89fc14b42df5604efababd678e65cfd5f158259" resname="likely the realm of elite world class runners">
+        <source>likely the realm of elite world class runners</source>
+        <target>vermutlich der Bereich von Läufern der Weltklasse</target>
       </trans-unit>
     </body>
   </file>
