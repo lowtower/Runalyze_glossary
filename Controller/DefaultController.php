@@ -271,4 +271,22 @@ class DefaultController extends AbstractController
     {
         return $this->renderCorrectView('@Glossary/topics/activity_type_detection.html.twig', $request);
     }
+
+    #[Route('/intensity-distribution', name: 'glossary-intensity-distribution', methods: ['GET'])]
+    public function intensityDistributionAction(Request $request): Response
+    {
+        return $this->renderCorrectView('@Glossary/topics/intensity_distribution.html.twig', $request);
+    }
+
+    #[Route('/aerobic-decoupling', name: 'glossary-aerobic-decoupling', methods: ['GET'])]
+    public function aerobicDecouplingAction(Request $request): Response
+    {
+        return $this->renderCorrectView('@Glossary/topics/aerobic_decoupling.html.twig', $request);
+    }
+
+    #[Route('/explorer-tiles', name: 'glossary-explorer-tiles', methods: ['GET'])]
+    public function explorerTilesAction(Request $request): Response
+    {
+        return $this->renderCorrectView('@Glossary/topics/explorer_tiles.html.twig', $request);
+    }
 }

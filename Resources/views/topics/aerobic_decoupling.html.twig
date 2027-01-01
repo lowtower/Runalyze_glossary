@@ -1,0 +1,58 @@
+{% extends "@Glossary/_base.html.twig" %}
+
+{% import '@Glossary/_macro/references.html.twig' as ref %}
+{% import '@Glossary/_macro/see_also.html.twig' as see %}
+
+{% block glossaryHeadline %}
+    {% trans %}Aerobic decoupling{% endtrans %}
+{% endblock %}
+
+{% block glossaryContent %}
+    <p class="text">
+        {% trans %}The aerobic decoupling shows how well you keep up your pace or power at the same heart rate. If your heart rate rises during a long activity although you do not get faster, both drift apart.{% endtrans %}
+    </p>
+
+    <p class="text">
+        {% trans %}Runalyze divides the activity into two halves of the same duration and compares the ratio of speed or power to heart rate:{% endtrans %}
+    </p>
+
+    <p class="c">
+        <em>{% trans %}Decoupling = (ratio of the first half - ratio of the second half) / ratio of the first half{% endtrans %}</em>
+    </p>
+
+    <table class="gloss">
+        <thead>
+            <tr>
+                <th>{% trans %}Value{% endtrans %}</th>
+                <th>{% trans %}Meaning according to TrainingPeaks{% endtrans %}</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>&lt; 5 %</td>
+                <td>{% trans %}strong aerobic endurance at this intensity{% endtrans %}</td>
+            </tr>
+            <tr>
+                <td>5 &hellip; 10 %</td>
+                <td>{% trans %}moderate limits of the endurance or fatigue{% endtrans %}</td>
+            </tr>
+            <tr>
+                <td>&gt; 10 %</td>
+                <td>{% trans %}probably above the aerobic threshold or not enough endurance{% endtrans %}</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <p class="text">
+        {% trans %}The value is only meaningful for long and steady activities. Intervals, breaks, heat and a fast finish change it. For runs, Runalyze uses the grade adjusted pace, so that hills have less influence. These limits come from coaching experience and not from research.{% endtrans %}
+    </p>
+
+    {{ see.seeAlsoHead() }}
+    {{ see.seeAlsoLink(path('glossary-efficiency-index'), 'Efficiency Index'|trans) }}
+    {{ see.seeAlsoLink(path('glossary-grade-adjusted-pace'), 'Grade adjusted pace'|trans) }}
+    {{ see.seeAlsoFoot() }}
+
+    {{ ref.referencesHead() }}
+    {{ ref.singleReferenceLink("https://www.trainingpeaks.com/learn/articles/aerobic-endurance-and-decoupling/", "TrainingPeaks: Aerobic Endurance and Decoupling") }}
+    {{ ref.referencesFoot() }}
+{% endblock %}
