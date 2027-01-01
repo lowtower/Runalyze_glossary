@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
+    bootstrap="vendor/autoload.php"
+    cacheDirectory=".phpunit.cache"
+    colors="true"
+    displayDetailsOnTestsThatTriggerDeprecations="true"
+    failOnDeprecation="true"
+    failOnNotice="true"
+    failOnWarning="true"
+>
+    <php>
+        <server name="KERNEL_CLASS" value="Runalyze\Bundle\GlossaryBundle\Tests\Fixtures\TestKernel"/>
+        <server name="APP_ENV" value="test" force="true"/>
+    </php>
+
+    <testsuites>
+        <testsuite name="Glossary">
+            <directory>Tests</directory>
+        </testsuite>
+    </testsuites>
+
+    <source>
+        <include>
+            <directory>Controller</directory>
+            <file>GlossaryBundle.php</file>
+        </include>
+    </source>
+</phpunit>
