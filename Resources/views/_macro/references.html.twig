@@ -16,6 +16,18 @@
         <li>{{ text }}, <a class="external" target="_blank" href="{{ url }}">{{ urlText|default(url) }}</a></li>
 {% endmacro %}
 
+{#
+    Links the article in the language of the user, otherwise the English one.
+    - articles: title of the article by language, f.e. {en: 'Heart rate', de: 'Herzfrequenz'}
+#}
+{% macro wikipediaLink(articles) %}
+    {% set user_language = app.request.locale|slice(0, 2) %}
+    {% set language = articles[user_language] is defined ? user_language : 'en' %}
+    {% if articles[language] is defined %}
+        <li><a class="external" target="_blank" hreflang="{{ language }}" href="https://{{ language }}.wikipedia.org/wiki/{{ articles[language]|replace({' ': '_'})|url_encode }}">Wikipedia - {{ articles[language] }}</a></li>
+    {% endif %}
+{% endmacro %}
+
 {% macro referencesFoot() %}
     </ol>
 {% endmacro %}

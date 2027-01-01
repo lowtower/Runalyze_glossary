@@ -1,5 +1,7 @@
 {% extends "@Glossary/_base.html.twig" %}
 
+{% import '@Glossary/_macro/references.html.twig' as ref %}
+
 {% block glossaryHeadline %}
     {% trans %}Respiration rate{% endtrans %}
 {% endblock %}
@@ -13,4 +15,8 @@
     <p class="text">
         {% trans %}Adults usually take 12 to 20 breaths per minute at rest. During exercise it can be up to 50 to 60. The values differ from person to person.{% endtrans %}
     </p>
+
+    {{ ref.referencesHead() }}
+    {{ ref.wikipediaLink({en: 'Respiratory rate', de: 'Atemfrequenz'}) }}
+    {{ ref.referencesFoot() }}
 {% endblock %}
