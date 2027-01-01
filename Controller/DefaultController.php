@@ -217,4 +217,28 @@ class DefaultController extends AbstractController
     {
         return $this->renderCorrectView('@Glossary/topics/detection_run_walk.html.twig', $request);
     }
+
+    #[Route('/eddington-number', name: 'glossary-eddington-number', methods: ['GET'])]
+    public function eddingtonNumberAction(Request $request): Response
+    {
+        return $this->renderCorrectView('@Glossary/topics/eddington_number.html.twig', $request);
+    }
+
+    #[Route('/best-efforts', name: 'glossary-best-efforts', methods: ['GET'])]
+    public function bestEffortsAction(Request $request): Response
+    {
+        return $this->renderCorrectView('@Glossary/topics/best_efforts.html.twig', $request);
+    }
+
+    #[Route('/critical-speed', name: 'glossary-critical-speed', methods: ['GET'])]
+    public function criticalSpeedAction(Request $request): Response
+    {
+        return $this->renderCorrectView('@Glossary/topics/critical_speed.html.twig', $request);
+    }
+
+    #[Route('/grade-adjusted-pace', name: 'glossary-grade-adjusted-pace', methods: ['GET'])]
+    public function gradeAdjustedPaceAction(Request $request): Response
+    {
+        return $this->renderCorrectView('@Glossary/topics/grade_adjusted_pace.html.twig', $request);
+    }
 }

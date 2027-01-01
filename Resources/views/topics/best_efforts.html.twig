@@ -1,0 +1,30 @@
+{% extends "@Glossary/_base.html.twig" %}
+
+{% import '@Glossary/_macro/references.html.twig' as ref %}
+{% import '@Glossary/_macro/see_also.html.twig' as see %}
+
+{% block glossaryHeadline %}
+    {% trans %}Best efforts{% endtrans %}
+{% endblock %}
+
+{% block glossaryContent %}
+    <p class="text">
+        {% trans %}The best efforts of an activity are its shortest times for fixed distances from 400 meters to the marathon, and its longest distances and highest average power for fixed durations from 30 seconds to 2 hours. They can be anywhere within the activity, so a fast section of a long run counts too.{% endtrans %}
+    </p>
+
+    <p class="text">
+        {% trans %}Together they form a curve that shows your strengths, from the sprint to the endurance. Comparing two periods shows where you have improved.{% endtrans %}
+    </p>
+
+    <p class="text">
+        {% trans %}Pauses count as time. Efforts faster than the world record are left out, because they result from GPS errors. Only measured power is used, no estimated one.{% endtrans %}
+    </p>
+
+    {{ see.seeAlsoHead() }}
+    {{ see.seeAlsoLink(path('glossary-critical-speed'), 'Critical speed'|trans) }}
+    {{ see.seeAlsoFoot() }}
+
+    {{ ref.referencesHead() }}
+    {{ ref.singleReferenceLink("https://worldathletics.org/records/by-category/world-records", "World Athletics - World Records") }}
+    {{ ref.referencesFoot() }}
+{% endblock %}

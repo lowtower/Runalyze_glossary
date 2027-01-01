@@ -1,0 +1,31 @@
+{% extends "@Glossary/_base.html.twig" %}
+
+{% import '@Glossary/_macro/references.html.twig' as ref %}
+{% import '@Glossary/_macro/see_also.html.twig' as see %}
+
+{% block glossaryHeadline %}
+    {% trans %}Eddington number{% endtrans %}
+{% endblock %}
+
+{% block glossaryContent %}
+    <p class="text">
+        {% trans %}The Eddington number is the largest number E for which you covered at least E kilometers (or miles) on at least E days. An Eddington number of 50 means that you covered at least 50 kilometers on at least 50 days.{% endtrans %}
+    </p>
+
+    <p class="text">
+        {% trans %}It is named after the astrophysicist Arthur Eddington, who used it for his bike rides and reached 84 miles in his lifetime. The number rewards consistency: every further step needs longer distances, and days below the new number no longer count.{% endtrans %}
+    </p>
+
+    <p class="text">
+        {% trans %}Runalyze adds up all activities of a sport on one day. In the same way it calculates the numbers for the duration in minutes, the elevation in meters (or feet) and the TRIMP. The numbers for kilometers and miles cannot be converted into each other.{% endtrans %}
+    </p>
+
+    {{ see.seeAlsoHead() }}
+    {{ see.seeAlsoLink(path('glossary-trimp'), 'TRIMP') }}
+    {{ see.seeAlsoFoot() }}
+
+    {{ ref.referencesHead() }}
+    {{ ref.singleReferenceText("Jeffers, D., Swanson, J.: How high is your E?, Physics World 18(10), 2005") }}
+    {{ ref.singleReferenceLink("https://en.wikipedia.org/wiki/Arthur_Eddington", "Wikipedia - Arthur Eddington") }}
+    {{ ref.referencesFoot() }}
+{% endblock %}

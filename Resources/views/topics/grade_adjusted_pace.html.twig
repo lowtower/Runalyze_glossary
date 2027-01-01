@@ -1,0 +1,39 @@
+{% extends "@Glossary/_base.html.twig" %}
+
+{% import '@Glossary/_macro/references.html.twig' as ref %}
+{% import '@Glossary/_macro/see_also.html.twig' as see %}
+
+{% block glossaryHeadline %}
+    {% trans %}Grade adjusted pace{% endtrans %} (GAP)
+{% endblock %}
+
+{% block glossaryContent %}
+    <p class="text">
+        {% trans %}The grade adjusted pace is the pace on a flat course that would be as strenuous as your pace uphill or downhill. So it is faster than your real pace uphill and slower downhill, and runs on hilly and flat courses can be compared.{% endtrans %}
+    </p>
+
+    <p class="text">
+        {% trans %}Runalyze uses the energy cost C of running that Minetti et al. measured for the gradient i between -0.45 and 0.45:{% endtrans %}
+    </p>
+
+    <p class="c">
+        <em>C(i) = 155.4 i<sup>5</sup> - 30.4 i<sup>4</sup> - 43.3 i<sup>3</sup> + 46.3 i<sup>2</sup> + 19.5 i + 3.6</em><br>
+        <em>{% trans %}GAP = pace × (3.6 / C(i)){% endtrans %}<sup>0.83</sup></em>
+    </p>
+
+    <p class="text">
+        {% trans %}The exponent weakens the adjustment and is not part of the study. For example, a pace of 5:00/km on a climb of 5 % becomes 4:01/km.{% endtrans %}
+    </p>
+
+    <p class="text">
+        {% trans %}Downhill the value is less reliable: in downhill races, runners were much slower than their energy cost would have allowed. The surface, the wind and errors of the elevation data are not taken into account.{% endtrans %}
+    </p>
+
+    {{ see.seeAlsoHead() }}
+    {{ see.seeAlsoLink(path('glossary-critical-speed'), 'Critical speed'|trans) }}
+    {{ see.seeAlsoFoot() }}
+
+    {{ ref.referencesHead() }}
+    {{ ref.singleReferenceLink("https://doi.org/10.1152/japplphysiol.01177.2001", "Minetti, A. E. et al.: Energy cost of walking and running at extreme uphill and downhill slopes, J Appl Physiol 93, 2002") }}
+    {{ ref.referencesFoot() }}
+{% endblock %}

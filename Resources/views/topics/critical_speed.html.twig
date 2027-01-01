@@ -1,0 +1,36 @@
+{% extends "@Glossary/_base.html.twig" %}
+
+{% import '@Glossary/_macro/references.html.twig' as ref %}
+{% import '@Glossary/_macro/see_also.html.twig' as see %}
+
+{% block glossaryHeadline %}
+    {% trans %}Critical speed{% endtrans %}
+{% endblock %}
+
+{% block glossaryContent %}
+    <p class="text">
+        {% trans %}The critical speed is the highest speed at which your metabolism still reaches a steady state. Below it you can run for a long time. Above it you can only cover a limited additional distance until you are exhausted, which is called D' and is the same for every speed.{% endtrans %}
+    </p>
+
+    <p class="c">
+        <em>{% trans %}Distance = D' + critical speed × time{% endtrans %}</em>
+    </p>
+
+    <p class="text">
+        {% trans %}Runalyze calculates it as the slope of the line through your best times over 400 m, 800 m and 5 km. These three distances predicted the marathon time best in a study with the training data of 25,000 recreational runners, who ran the marathon at about 85 % of their critical speed on average. As in the study, the times are converted to a flat course.{% endtrans %}
+    </p>
+
+    <p class="text">
+        {% trans %}The value shows a trend and not a measured threshold, because it is only right if you ran all three distances at your limit. Without fast sections over 400 m and 800 m it is close to your pace over 5 km. A few fast intervals make it more meaningful.{% endtrans %}
+    </p>
+
+    {{ see.seeAlsoHead() }}
+    {{ see.seeAlsoLink(path('glossary-best-efforts'), 'Best efforts'|trans) }}
+    {{ see.seeAlsoLink(path('glossary-grade-adjusted-pace'), 'Grade adjusted pace'|trans) }}
+    {{ see.seeAlsoFoot() }}
+
+    {{ ref.referencesHead() }}
+    {{ ref.singleReferenceLink("https://pmc.ncbi.nlm.nih.gov/articles/PMC7664951", "Smyth, B., Muniz-Pumares, D.: Calculation of Critical Speed from Raw Training Data in Recreational Marathon Runners, Med Sci Sports Exerc 52(12), 2020") }}
+    {{ ref.singleReferenceLink("https://pmc.ncbi.nlm.nih.gov/articles/PMC5070974", "Poole, D. C. et al.: Critical Power: An Important Fatigue Threshold in Exercise Physiology, Med Sci Sports Exerc 48(11), 2016") }}
+    {{ ref.referencesFoot() }}
+{% endblock %}
