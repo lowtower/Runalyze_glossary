@@ -638,9 +638,9 @@
         <source>GAP = pace × (3.6 / C(i))</source>
         <target state="needs-review-translation">GAP = Tempo × (3,6 / C(i))</target>
       </trans-unit>
-      <trans-unit id="cb73363bfb268ee489685fe118ed054975519d96" resname="The exponent weakens the adjustment and is not part of the study. For example, a pace of 5:00/km on a climb of 5 % becomes 4:01/km.">
-        <source>The exponent weakens the adjustment and is not part of the study. For example, a pace of 5:00/km on a climb of 5 % becomes 4:01/km.</source>
-        <target state="needs-review-translation">Der Exponent schwächt die Umrechnung ab und stammt nicht aus der Studie. Aus einem Tempo von 5:00/km bei 5 % Steigung werden zum Beispiel 4:01/km.</target>
+      <trans-unit id="52e712abe1431ce47cd63b17a10ff89e8837dfad" resname="The exponent weakens the adjustment and is not part of the study. For example, a pace of 5:00 min/km on a climb of 5 % becomes 4:01 min/km.">
+        <source>The exponent weakens the adjustment and is not part of the study. For example, a pace of 5:00 min/km on a climb of 5 % becomes 4:01 min/km.</source>
+        <target state="needs-review-translation">Der Exponent schwächt die Umrechnung ab und stammt nicht aus der Studie. Aus einem Tempo von 5:00 min/km bei 5 % Steigung werden zum Beispiel 4:01 min/km.</target>
       </trans-unit>
       <trans-unit id="f4fdb4c2bf2ca83d5bd291c735486bacc4182321" resname="Downhill the value is less reliable: in downhill races, runners were much slower than their energy cost would have allowed. The surface, the wind and errors of the elevation data are not taken into account.">
         <source>Downhill the value is less reliable: in downhill races, runners were much slower than their energy cost would have allowed. The surface, the wind and errors of the elevation data are not taken into account.</source>
