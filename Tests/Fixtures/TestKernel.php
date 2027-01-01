@@ -38,6 +38,8 @@ final class TestKernel extends Kernel
             'secret' => 'test',
             'test' => true,
             'default_locale' => 'en',
+            'enabled_locales' => ['en', 'de', 'fr'],
+            'set_locale_from_accept_language' => true,
             'translator' => [
                 'fallbacks' => ['en'],
                 'paths' => ['%kernel.project_dir%/vendor/runalyze/translations/xlf'],
