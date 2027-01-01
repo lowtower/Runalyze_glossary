@@ -62,6 +62,14 @@ final class GlossaryPagesTest extends WebTestCase
         $this->assertCount($text === '' ? 0 : 1, $links);
     }
 
+    #[DataProvider('topicPages')]
+    public function testTopicHasNoGermanTextInEnglish(string $url): void
+    {
+        $page = self::createClient()->request('GET', $url);
+
+        $this->assertDoesNotMatchRegularExpression('/[äöüß]|\b(und|der|die|das|ist|eine?)\b/iu', $page->filter('.glossary')->text());
+    }
+
     public function testEveryTopicTemplateHasARoute(): void
     {
         $controller = (string) file_get_contents(__DIR__ . '/../Controller/DefaultController.php');

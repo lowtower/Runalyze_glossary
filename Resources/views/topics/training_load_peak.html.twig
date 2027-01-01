@@ -1,33 +1,35 @@
 {% extends "@Glossary/_base.html.twig" %}
 
 {% import '@Glossary/_macro/references.html.twig' as ref %}
+{% import '@Glossary/_macro/see_also.html.twig' as see %}
 
 {% block glossaryHeadline %}
-    Trainingsbelastung
+    {% trans %}Training load{% endtrans %}
 {% endblock %}
 
 {% block glossaryContent %}
     <p class="text">
-        Die Belastung eines Trainings ist ein numerischer Wert, der angibt, inwieweit sich das Training auf den Körper auswirkt.
-        Sie basiert auf der berechneten EPOC. Garmin ermittelt die Belastung für einzelne Trainings und stellt außerdem Belastungsmessungen
-        zum Berechnen der wöchentlichen Trainingsbelastung und des wöchentlichen Trainingszustands zusammen.
+        {% trans %}The training load is a number that shows how much a training affects your body. Garmin calculates it for each activity from the estimated EPOC and adds up the activities of several days to the load of your training.{% endtrans %}
     </p>
 
+    <h2>{% trans %}Training load and EPOC{% endtrans %}</h2>
     <p class="text">
-        <u>Belastung und EPOC</u>
-        <br/>
-        Nach Abschluss eines Trainings nimmt Ihr Körper mehr Sauerstoff auf als im Ruhezustand (Afterburn-Effekt).
-        Dieses Phänomen ist als Sauerstoffmehraufnahme nach Belastungsende (EPOC; Excess post-exercise Oxygen Consumption) bekannt.
-        Da der vom Körper aufgenommene Sauerstoff direkt mit der verbrauchten Energie im Zusammenhang steht, eignet sich die EPOC ausgezeichnet zum Messen der Trainingsbelastung.
-        Sie gibt an, wie sehr sich der Körper bemühen muss, das normale Niveau wiederherzustellen.
+        {% trans %}After a training your body takes in more oxygen than at rest. This is called excess post-exercise oxygen consumption (EPOC) or afterburn effect.{% endtrans %}
+        {% trans %}As oxygen is directly related to the energy used, EPOC shows how much your body has to do to get back to its normal level.{% endtrans %}
     </p>
 
+    <h2>{% trans %}Use for your training{% endtrans %}</h2>
     <p class="text">
-        <u>Verwenden der Belastung für das Training</u>
-        <br/>
-        Die Trainingsbelastung bietet sich an, um die Intensität verschiedener Trainings im Vergleich miteinander zu messen.
-        Im Allgemeinen weisen höhere Belastungswerte auf ein wirkungsvolleres Training hin, jedoch bietet es sich in Bezug auf die Erholung an,
-        ein ausgewogenes Verhältnis von höheren und niedrigeren Belastungswerten zu haben.
+        {% trans %}With the training load you can compare how demanding different activities were. Higher values usually mean a stronger stimulus, but a balanced mix of higher and lower values gives you the time to recover.{% endtrans %}
     </p>
 
+    {{ see.seeAlsoHead() }}
+    {{ see.seeAlsoLink(path('glossary-training-effect'), 'Training effect'|trans) }}
+    {{ see.seeAlsoLink(path('glossary-recovery-time'), 'Recovery time'|trans) }}
+    {{ see.seeAlsoLink(path('glossary-trimp'), 'TRIMP') }}
+    {{ see.seeAlsoFoot() }}
+
+    {{ ref.referencesHead() }}
+    {{ ref.singleReferenceLink("https://www8.garmin.com/manuals/webhelp/GUID-2492EDA1-1182-400B-8F43-D8B3211E4F3C/EN-US/GUID-44C7BB4B-EFF7-4A42-AC03-8A6AABB94807.html", "Garmin: Training Status") }}
+    {{ ref.referencesFoot() }}
 {% endblock %}

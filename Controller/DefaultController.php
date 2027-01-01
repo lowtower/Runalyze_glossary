@@ -241,4 +241,34 @@ class DefaultController extends AbstractController
     {
         return $this->renderCorrectView('@Glossary/topics/grade_adjusted_pace.html.twig', $request);
     }
+
+    #[Route('/lactate-threshold', name: 'glossary-lactate-threshold', methods: ['GET'])]
+    public function lactateThresholdAction(Request $request): Response
+    {
+        return $this->renderCorrectView('@Glossary/topics/lactate_threshold.html.twig', $request);
+    }
+
+    #[Route('/recovery-time', name: 'glossary-recovery-time', methods: ['GET'])]
+    public function recoveryTimeAction(Request $request): Response
+    {
+        return $this->renderCorrectView('@Glossary/topics/recovery_time.html.twig', $request);
+    }
+
+    #[Route('/sweat-loss', name: 'glossary-sweat-loss', methods: ['GET'])]
+    public function sweatLossAction(Request $request): Response
+    {
+        return $this->renderCorrectView('@Glossary/topics/sweat_loss.html.twig', $request);
+    }
+
+    #[Route('/energy', name: 'glossary-energy', methods: ['GET'])]
+    public function energyAction(Request $request): Response
+    {
+        return $this->renderCorrectView('@Glossary/topics/energy.html.twig', $request);
+    }
+
+    #[Route('/activity-type-detection', name: 'glossary-activity-type-detection', methods: ['GET'])]
+    public function activityTypeDetectionAction(Request $request): Response
+    {
+        return $this->renderCorrectView('@Glossary/topics/activity_type_detection.html.twig', $request);
+    }
 }

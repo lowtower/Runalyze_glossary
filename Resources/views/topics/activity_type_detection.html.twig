@@ -1,0 +1,58 @@
+{% extends "@Glossary/_base.html.twig" %}
+
+{% import '@Glossary/_macro/see_also.html.twig' as see %}
+
+{% block glossaryHeadline %}
+    {% trans %}Detection of activity types{% endtrans %}
+{% endblock %}
+
+{% block glossaryContent %}
+    <p class="text">
+        {% trans %}When importing a file, Runalyze detects some activity types. Your sport needs an activity type with the abbreviation for this.{% endtrans %}
+    </p>
+
+    <table class="gloss">
+        <thead>
+            <tr>
+                <th>{% trans %}Abbreviation{% endtrans %}</th>
+                <th>{% trans %}Name{% endtrans %}</th>
+                <th>{% trans %}Detected by{% endtrans %}</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>IT</td>
+                <td>{% trans %}Interval training{% endtrans %}</td>
+                <td>{% trans %}At least 3 laps with the same distance or duration and equal recovery laps in between{% endtrans %}</td>
+            </tr>
+            <tr>
+                <td>TR</td>
+                <td>{% trans %}Tempo Run{% endtrans %}</td>
+                <td>{% trans %}Self-evaluation: effort 10, feeling 1{% endtrans %}</td>
+            </tr>
+            <tr>
+                <td>GA</td>
+                <td>{% trans %}Base endurance{% endtrans %}</td>
+                <td>{% trans %}Self-evaluation: effort 1, feeling 4{% endtrans %}</td>
+            </tr>
+            <tr>
+                <td>RG</td>
+                <td>{% trans %}Regeneration Run{% endtrans %}</td>
+                <td>{% trans %}Self-evaluation: effort 1, feeling 5{% endtrans %}</td>
+            </tr>
+            <tr>
+                <td>PG</td>
+                <td>{% trans %}Pace Goal{% endtrans %}</td>
+                <td>{% trans %}The file contains a PacePro plan by Garmin{% endtrans %}</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <p class="text">
+        {% trans %}If none of them applies, the name of the workout in the file selects the activity type with the same name.{% endtrans %}
+    </p>
+
+    {{ see.seeAlsoHead() }}
+    {{ see.seeAlsoLink(path('glossary-self-evaluation'), 'Self-evaluation'|trans) }}
+    {{ see.seeAlsoFoot() }}
+{% endblock %}
