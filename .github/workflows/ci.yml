@@ -1,0 +1,63 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  checks:
+    name: Templates, translations & code
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.5'
+          coverage: none
+
+      - name: Validate Composer manifest and lockfile
+        run: composer validate --strict
+
+      - name: Install Composer dependencies
+        id: dependencies
+        uses: ramsey/composer-install@v4
+
+      # Every check runs even if another one failed, so that one run reports all problems.
+      - name: PHPUnit
+        if: ${{ !cancelled() && steps.dependencies.outcome == 'success' }}
+        run: composer test
+
+      - name: XLIFF syntax
+        if: ${{ !cancelled() && steps.dependencies.outcome == 'success' }}
+        run: composer translations:lint
+
+      - name: TwigCS
+        if: ${{ !cancelled() && steps.dependencies.outcome == 'success' }}
+        run: composer twig:lint
+
+      - name: EasyCodingStandard
+        if: ${{ !cancelled() && steps.dependencies.outcome == 'success' }}
+        run: composer lint
+
+      - name: PHPStan (level 8)
+        if: ${{ !cancelled() && steps.dependencies.outcome == 'success' }}
+        run: composer analyse
+
+      - name: Rector (dry-run)
+        if: ${{ !cancelled() && steps.dependencies.outcome == 'success' }}
+        run: composer rector

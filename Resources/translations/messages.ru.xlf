@@ -53,7 +53,7 @@
       </trans-unit>
       <trans-unit id="ade055974a1a9eeda24b67ac6c97024df419257d" resname="Chronic Training Load represents your current degree of fitness, being an exponentially weighted average of your training load (i.e. %trimp%) over a period of 42 days by default." approved="yes">
         <source>Chronic Training Load represents your current degree of fitness, being an exponentially weighted average of your training load (i.e. %trimp%) over a period of 42 days by default.</source>
-        <target state="translated">Постоянная тренировочная нагрузка характеризует текущую степень тренированности, является экспоненциально взвешенной средней тренировочной нагрузкой (т.е. % Trimp%) в течение 42 дней (по умолчанию).</target>
+        <target state="translated">Постоянная тренировочная нагрузка характеризует текущую степень тренированности, является экспоненциально взвешенной средней тренировочной нагрузкой (т.е. %trimp%) в течение 42 дней (по умолчанию).</target>
         <jms:reference-file line="12">/../../../../../../../../../vendor/runalyze/glossary/Resources/views/topics/ctl.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="58d17582a05d81dbc970a2fb5dde4c86c385cf6c" resname="Danger" approved="yes">
@@ -80,7 +80,7 @@
       </trans-unit>
       <trans-unit id="f5b714cf9c01c1409607b3b011a56706a8e8a162" resname="Easy TRIMP is the maximal allowed TRIMP for the following day that will keep TSB at 0, i.e. keeps a balanced training stress." approved="yes">
         <source>Easy TRIMP is the maximal allowed TRIMP for the following day that will keep TSB at 0, i.e. keeps a balanced training stress.</source>
-        <target state="translated">Легкий %TRIMP% - это максимально допустимый %TRIMP% на следующий день, который будет поддерживать TSB на 0, т.е. сохранит сбалансированную тренировочную нагрузку.</target>
+        <target state="translated">Легкий TRIMP - это максимально допустимый TRIMP на следующий день, который будет поддерживать TSB на 0, т.е. сохранит сбалансированную тренировочную нагрузку.</target>
         <jms:reference-file line="11">/../../../../../../../../../vendor/runalyze/glossary/Resources/views/topics/easy_trimp.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="771bde487f47893e5588724872fd1fbf676c3ef7" resname="Every athlete has to test his maximal heart rate as it's highly individual and common rules of thumb may be far off for a single person." approved="yes">
