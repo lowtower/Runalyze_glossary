@@ -1242,6 +1242,46 @@
         <source>Largest cluster: the largest connected group of tiles whose four neighbors are all visited.</source>
         <target state="needs-review-translation">Größtes Cluster: die größte zusammenhängende Gruppe von Kacheln, deren vier Nachbarn alle besucht sind.</target>
       </trans-unit>
+      <trans-unit id="8376aa82e603197cfd752449d47af9bd0160a462" resname="Starting values for the thresholds">
+        <source>Starting values for the thresholds</source>
+        <target state="needs-review-translation">Startwerte für die Schwellen</target>
+      </trans-unit>
+      <trans-unit id="91b42ac996814c67c81cd3aecdf4404bf898ea6b" resname="The best source for your thresholds is a performance test. Without one, Runalyze Next suggests two shares of your maximal heart rate as a rule of thumb:">
+        <source>The best source for your thresholds is a performance test. Without one, Runalyze Next suggests two shares of your maximal heart rate as a rule of thumb:</source>
+        <target state="needs-review-translation">Die beste Quelle für deine Schwellen ist eine Leistungsdiagnostik. Ohne sie schlägt Runalyze Next als Faustregel zwei Anteile deiner maximalen Herzfrequenz vor:</target>
+      </trans-unit>
+      <trans-unit id="1855c2e357023dd4f4d4eb827506658f22907ca7" resname="Sport">
+        <source>Sport</source>
+        <target state="needs-review-translation">Sportart</target>
+      </trans-unit>
+      <trans-unit id="3b6f5648f6bff66fe53c461fe4b822341b54707c" resname="First threshold">
+        <source>First threshold</source>
+        <target state="needs-review-translation">Erste Schwelle</target>
+      </trans-unit>
+      <trans-unit id="4259e4fe1083f60ff860d337492900ee7e3738a5" resname="Second threshold">
+        <source>Second threshold</source>
+        <target state="needs-review-translation">Zweite Schwelle</target>
+      </trans-unit>
+      <trans-unit id="73989d9c59264da08a15dba21c7d58237a91f08f" resname="Running">
+        <source>Running</source>
+        <target state="needs-review-translation">Laufen</target>
+      </trans-unit>
+      <trans-unit id="b8ca49c5d521865dc1abd077b13cee2d18478631" resname="Cycling">
+        <source>Cycling</source>
+        <target state="needs-review-translation">Radfahren</target>
+      </trans-unit>
+      <trans-unit id="c675a6f95f14e6e93174d218d85a210bcde23a8f" resname="The values for running are rounded averages of two studies with more than 2,600 persons. In one of them, the first threshold was at 84 percent for men and 86 percent for women, and the second one at 93 and 94 percent. In the other one, the values were lower for persons with a low fitness level.">
+        <source>The values for running are rounded averages of two studies with more than 2,600 persons. In one of them, the first threshold was at 84 percent for men and 86 percent for women, and the second one at 93 and 94 percent. In the other one, the values were lower for persons with a low fitness level.</source>
+        <target state="needs-review-translation">Die Werte für das Laufen sind gerundete Mittelwerte aus zwei Studien mit mehr als 2.600 Personen. In der einen lag die erste Schwelle bei Männern bei 84 % und bei Frauen bei 86 %, die zweite bei 93 % und 94 %. In der anderen waren die Werte bei Personen mit geringer Fitness niedriger.</target>
+      </trans-unit>
+      <trans-unit id="c8712950cf997c3a7bed3e809dbc87c469c5773b" resname="The heart rate is lower in cycling than in running. Runalyze Next knows only one maximal heart rate, which usually comes from running. Therefore the values for cycling are converted: with the same triathletes, the thresholds on the bike were at 136 and 163 bpm and the maximal heart rate in running was 183 bpm.">
+        <source>The heart rate is lower in cycling than in running. Runalyze Next knows only one maximal heart rate, which usually comes from running. Therefore the values for cycling are converted: with the same triathletes, the thresholds on the bike were at 136 and 163 bpm and the maximal heart rate in running was 183 bpm.</source>
+        <target state="needs-review-translation">Beim Radfahren ist die Herzfrequenz niedriger als beim Laufen. Runalyze Next kennt nur eine maximale Herzfrequenz, die meist vom Laufen stammt. Deshalb sind die Werte für das Radfahren umgerechnet: Bei denselben Triathleten lagen die Schwellen auf dem Rad bei 136 und 163 bpm und die maximale Herzfrequenz beim Laufen bei 183 bpm.</target>
+      </trans-unit>
+      <trans-unit id="bd0b4d0e445720b0e9a44f65472ddb739dc193aa" resname="The thresholds of a single person can differ from these values by 5 percentage points or more. Sex and fitness change them only by a few percentage points, and a study with runners found no significant difference between an average age of 38 and 58 years. There are no starting values for other sports, because we found no suitable studies.">
+        <source>The thresholds of a single person can differ from these values by 5 percentage points or more. Sex and fitness change them only by a few percentage points, and a study with runners found no significant difference between an average age of 38 and 58 years. There are no starting values for other sports, because we found no suitable studies.</source>
+        <target state="needs-review-translation">Die Schwellen einer einzelnen Person können um 5 Prozentpunkte oder mehr von diesen Werten abweichen. Geschlecht und Fitness verändern sie nur um wenige Prozentpunkte, und eine Studie mit Läufern fand keinen signifikanten Unterschied zwischen einem Durchschnittsalter von 38 und 58 Jahren. Für andere Sportarten gibt es keine Startwerte, weil wir keine geeigneten Studien gefunden haben.</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
