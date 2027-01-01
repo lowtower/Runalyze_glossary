@@ -1090,6 +1090,118 @@
         <source>If none of them applies, the name of the workout in the file selects the activity type with the same name.</source>
         <target state="needs-review-translation">Trifft nichts davon zu, wählt der Name des Workouts in der Datei den Trainingstyp mit demselben Namen.</target>
       </trans-unit>
+      <trans-unit id="644af22aea9e764ce6ff4b493c5ad06260f2b187" resname="Intensity distribution">
+        <source>Intensity distribution</source>
+        <target state="needs-review-translation">Intensitätsverteilung</target>
+      </trans-unit>
+      <trans-unit id="6f26661c6b57222db6ea5f6b4a454d5e0a1aca87" resname="The intensity distribution shows how much of your training was easy, moderate and hard. Two thresholds separate the three zones, for example the two lactate or ventilatory thresholds of a performance test:">
+        <source>The intensity distribution shows how much of your training was easy, moderate and hard. Two thresholds separate the three zones, for example the two lactate or ventilatory thresholds of a performance test:</source>
+        <target state="needs-review-translation">Die Intensitätsverteilung zeigt, wie viel deines Trainings locker, mittel und hart war. Zwei Schwellen trennen die drei Zonen, zum Beispiel die beiden Laktat- oder Atemschwellen aus einer Leistungsdiagnostik:</target>
+      </trans-unit>
+      <trans-unit id="b6e1bde1a14317671097116525f935a2faa8fcd0" resname="below the first threshold">
+        <source>below the first threshold</source>
+        <target state="needs-review-translation">unter der ersten Schwelle</target>
+      </trans-unit>
+      <trans-unit id="861c4f67e887dec85292d36ab05cd7a1a7275228" resname="easy">
+        <source>easy</source>
+        <target state="needs-review-translation">locker</target>
+      </trans-unit>
+      <trans-unit id="b1dbe8d6cb3ccd00d787bcb8302949f53b0c701d" resname="between the thresholds">
+        <source>between the thresholds</source>
+        <target state="needs-review-translation">zwischen den Schwellen</target>
+      </trans-unit>
+      <trans-unit id="78cd1257c37fda821c7ab40fa6cff7339858ddba" resname="moderate">
+        <source>moderate</source>
+        <target state="needs-review-translation">mittel</target>
+      </trans-unit>
+      <trans-unit id="4acbcaf54155af30009bc643c20072650b684c1f" resname="from the second threshold">
+        <source>from the second threshold</source>
+        <target state="needs-review-translation">ab der zweiten Schwelle</target>
+      </trans-unit>
+      <trans-unit id="cae5970fc939e302346d8b50d4fb711b7e515c4b" resname="hard">
+        <source>hard</source>
+        <target state="needs-review-translation">hart</target>
+      </trans-unit>
+      <trans-unit id="7c5b787fc4eab0ac7f12d23b22c56902c84b61c3" resname="You enter the thresholds in the settings of each sport. Runalyze adds up the recorded time at each heart rate, so that new thresholds also apply to older activities. The heart rate follows the effort with a delay. Therefore short intervals count less than they feel.">
+        <source>You enter the thresholds in the settings of each sport. Runalyze adds up the recorded time at each heart rate, so that new thresholds also apply to older activities. The heart rate follows the effort with a delay. Therefore short intervals count less than they feel.</source>
+        <target state="needs-review-translation">Die Schwellen trägst du in den Einstellungen der jeweiligen Sportart ein. Runalyze summiert die aufgezeichnete Zeit bei jeder Herzfrequenz, sodass neue Schwellen auch für ältere Aktivitäten gelten. Die Herzfrequenz folgt der Anstrengung mit Verzögerung. Deshalb zählen kurze Intervalle weniger, als sie sich anfühlen.</target>
+      </trans-unit>
+      <trans-unit id="6c6d30c200b9cd9a207d8e4957fd5d8555bc83f6" resname="Polarization index">
+        <source>Polarization index</source>
+        <target state="needs-review-translation">Polarisierungsindex</target>
+      </trans-unit>
+      <trans-unit id="9768aed44e1d1d9dae41f5c161af2af79296a6cc" resname="The polarization index shows whether your training is polarized: a lot of easy training, some hard training and only little in between.">
+        <source>The polarization index shows whether your training is polarized: a lot of easy training, some hard training and only little in between.</source>
+        <target state="needs-review-translation">Der Polarisierungsindex zeigt, ob dein Training polarisiert ist: viel lockeres Training, etwas hartes und nur wenig dazwischen.</target>
+      </trans-unit>
+      <trans-unit id="be1748449a534b703d66c7737d4363d1011dd177" resname="Index = log10(zone 1 / zone 2 × zone 3 × 100)">
+        <source>Index = log10(zone 1 / zone 2 × zone 3 × 100)</source>
+        <target state="needs-review-translation">Index = log10(Zone 1 / Zone 2 × Zone 3 × 100)</target>
+      </trans-unit>
+      <trans-unit id="7a8b751f8f352cbfe020f3e1e3836445b74936f5" resname="The zones are shares between 0 and 1. A value above 2.00 means polarized training. With the shares 0.80, 0.05 and 0.15 it is 2.38. Without time in zone 3 the index is 0, and it is not defined if zone 3 is larger than zone 1.">
+        <source>The zones are shares between 0 and 1. A value above 2.00 means polarized training. With the shares 0.80, 0.05 and 0.15 it is 2.38. Without time in zone 3 the index is 0, and it is not defined if zone 3 is larger than zone 1.</source>
+        <target state="needs-review-translation">Die Zonen sind Anteile zwischen 0 und 1. Ein Wert über 2,00 bedeutet polarisiertes Training. Bei den Anteilen 0,80, 0,05 und 0,15 beträgt er 2,38. Ohne Zeit in Zone 3 ist der Index 0, und er ist nicht definiert, wenn Zone 3 größer als Zone 1 ist.</target>
+      </trans-unit>
+      <trans-unit id="c6b05cce598976004541b360f925bd6d2e257b26" resname="The index describes your training and does not judge it. Other distributions can be right too, depending on your goal and the time of the season.">
+        <source>The index describes your training and does not judge it. Other distributions can be right too, depending on your goal and the time of the season.</source>
+        <target state="needs-review-translation">Der Index beschreibt dein Training und bewertet es nicht. Je nach Ziel und Zeitpunkt in der Saison können auch andere Verteilungen richtig sein.</target>
+      </trans-unit>
+      <trans-unit id="34ed26251269af5d61d2a895215603fcd7f4147a" resname="Aerobic decoupling">
+        <source>Aerobic decoupling</source>
+        <target state="needs-review-translation">Aerobe Entkopplung</target>
+      </trans-unit>
+      <trans-unit id="2198099306a8b69e07ab688e287931cfbe230935" resname="The aerobic decoupling shows how well you keep up your pace or power at the same heart rate. If your heart rate rises during a long activity although you do not get faster, both drift apart.">
+        <source>The aerobic decoupling shows how well you keep up your pace or power at the same heart rate. If your heart rate rises during a long activity although you do not get faster, both drift apart.</source>
+        <target state="needs-review-translation">Die aerobe Entkopplung zeigt, wie gut du dein Tempo oder deine Leistung bei gleicher Herzfrequenz halten kannst. Steigt deine Herzfrequenz während einer langen Aktivität, obwohl du nicht schneller wirst, driften beide auseinander.</target>
+      </trans-unit>
+      <trans-unit id="aa2d597e4f4d0c28375c823b1988ec53a89476c4" resname="Runalyze divides the activity into two halves of the same duration and compares the ratio of speed or power to heart rate:">
+        <source>Runalyze divides the activity into two halves of the same duration and compares the ratio of speed or power to heart rate:</source>
+        <target state="needs-review-translation">Runalyze teilt die Aktivität in zwei gleich lange Hälften und vergleicht das Verhältnis von Geschwindigkeit oder Leistung zu Herzfrequenz:</target>
+      </trans-unit>
+      <trans-unit id="dcb983bc3ed3e6e2c729e33218043f8096dc3fea" resname="Decoupling = (ratio of the first half - ratio of the second half) / ratio of the first half">
+        <source>Decoupling = (ratio of the first half - ratio of the second half) / ratio of the first half</source>
+        <target state="needs-review-translation">Entkopplung = (Verhältnis der ersten Hälfte - Verhältnis der zweiten Hälfte) / Verhältnis der ersten Hälfte</target>
+      </trans-unit>
+      <trans-unit id="0e66c73d5e86f4ea1fac7dd2f7a163cc6637dc5d" resname="Meaning according to TrainingPeaks">
+        <source>Meaning according to TrainingPeaks</source>
+        <target state="needs-review-translation">Bedeutung laut TrainingPeaks</target>
+      </trans-unit>
+      <trans-unit id="3e36744bc755f0415b2becd147bcb96f52b9fc30" resname="strong aerobic endurance at this intensity">
+        <source>strong aerobic endurance at this intensity</source>
+        <target state="needs-review-translation">gute aerobe Ausdauer bei dieser Intensität</target>
+      </trans-unit>
+      <trans-unit id="3da37b46115fd44519780150719124174dbbe95b" resname="moderate limits of the endurance or fatigue">
+        <source>moderate limits of the endurance or fatigue</source>
+        <target state="needs-review-translation">mäßige Grenzen der Ausdauer oder Ermüdung</target>
+      </trans-unit>
+      <trans-unit id="fd4fe24a628df4fc6ee2308fd55017744193c1ce" resname="probably above the aerobic threshold or not enough endurance">
+        <source>probably above the aerobic threshold or not enough endurance</source>
+        <target state="needs-review-translation">wahrscheinlich über der aeroben Schwelle oder zu wenig Ausdauer</target>
+      </trans-unit>
+      <trans-unit id="5f55e537c69469c4ba181e1c8ee11c7935539b78" resname="The value is only meaningful for long and steady activities. Intervals, breaks, heat and a fast finish change it. For runs, Runalyze uses the grade adjusted pace, so that hills have less influence. These limits come from coaching experience and not from research.">
+        <source>The value is only meaningful for long and steady activities. Intervals, breaks, heat and a fast finish change it. For runs, Runalyze uses the grade adjusted pace, so that hills have less influence. These limits come from coaching experience and not from research.</source>
+        <target state="needs-review-translation">Der Wert ist nur bei langen und gleichmäßigen Aktivitäten aussagekräftig. Intervalle, Pausen, Hitze und ein schnelles Ende verändern ihn. Bei Läufen nutzt Runalyze das steigungsbereinigte Tempo, damit Hügel weniger Einfluss haben. Die Grenzen stammen aus der Trainingspraxis und nicht aus der Forschung.</target>
+      </trans-unit>
+      <trans-unit id="8f156603840939e537b4737d3758187958d2212d" resname="Explorer tiles">
+        <source>Explorer tiles</source>
+        <target state="needs-review-translation">Kacheln</target>
+      </trans-unit>
+      <trans-unit id="b2c4da707e252bd590debd2dd778d775b6a02624" resname="Online maps consist of square tiles. Runalyze counts how many of them you have visited with your activities. This is a reason to explore new ways.">
+        <source>Online maps consist of square tiles. Runalyze counts how many of them you have visited with your activities. This is a reason to explore new ways.</source>
+        <target state="needs-review-translation">Onlinekarten bestehen aus quadratischen Kacheln. Runalyze zählt, wie viele davon du mit deinen Aktivitäten besucht hast. Das ist ein Anlass, neue Wege zu erkunden.</target>
+      </trans-unit>
+      <trans-unit id="9f94688a8dcaa63e531ad42aaeb6c52595003084" resname="As in other apps, the tiles have the size of zoom level 14. Their sides are about 2.4 km long at the equator and about 1.6 km in Central Europe. One recorded point is enough to visit a tile.">
+        <source>As in other apps, the tiles have the size of zoom level 14. Their sides are about 2.4 km long at the equator and about 1.6 km in Central Europe. One recorded point is enough to visit a tile.</source>
+        <target state="needs-review-translation">Wie in anderen Apps haben die Kacheln die Größe der Zoomstufe 14. Ihre Seiten sind am Äquator etwa 2,4 km und in Mitteleuropa etwa 1,6 km lang. Ein aufgezeichneter Punkt genügt, um eine Kachel zu besuchen.</target>
+      </trans-unit>
+      <trans-unit id="01cc66f2b18439eaa2cc7681a776c5fadaf13893" resname="Largest square: the largest square area in which you have visited all tiles. Its value is the number of tiles on one side.">
+        <source>Largest square: the largest square area in which you have visited all tiles. Its value is the number of tiles on one side.</source>
+        <target state="needs-review-translation">Größtes Quadrat: die größte quadratische Fläche, in der du alle Kacheln besucht hast. Der Wert ist die Anzahl der Kacheln einer Seite.</target>
+      </trans-unit>
+      <trans-unit id="c3e01b806d0636060874ce0668cb0f1f25a7789b" resname="Largest cluster: the largest connected group of tiles whose four neighbors are all visited.">
+        <source>Largest cluster: the largest connected group of tiles whose four neighbors are all visited.</source>
+        <target state="needs-review-translation">Größtes Cluster: die größte zusammenhängende Gruppe von Kacheln, deren vier Nachbarn alle besucht sind.</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>

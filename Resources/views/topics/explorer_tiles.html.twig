@@ -1,0 +1,31 @@
+{% extends "@Glossary/_base.html.twig" %}
+
+{% import '@Glossary/_macro/references.html.twig' as ref %}
+{% import '@Glossary/_macro/see_also.html.twig' as see %}
+
+{% block glossaryHeadline %}
+    {% trans %}Explorer tiles{% endtrans %}
+{% endblock %}
+
+{% block glossaryContent %}
+    <p class="text">
+        {% trans %}Online maps consist of square tiles. Runalyze counts how many of them you have visited with your activities. This is a reason to explore new ways.{% endtrans %}
+    </p>
+
+    <p class="text">
+        {% trans %}As in other apps, the tiles have the size of zoom level 14. Their sides are about 2.4 km long at the equator and about 1.6 km in Central Europe. One recorded point is enough to visit a tile.{% endtrans %}
+    </p>
+
+    <ul>
+        <li>{% trans %}Largest square: the largest square area in which you have visited all tiles. Its value is the number of tiles on one side.{% endtrans %}</li>
+        <li>{% trans %}Largest cluster: the largest connected group of tiles whose four neighbors are all visited.{% endtrans %}</li>
+    </ul>
+
+    {{ see.seeAlsoHead() }}
+    {{ see.seeAlsoLink(path('glossary-eddington-number'), 'Eddington number'|trans) }}
+    {{ see.seeAlsoFoot() }}
+
+    {{ ref.referencesHead() }}
+    {{ ref.singleReferenceLink("https://blog.veloviewer.com/veloviewer-explorer-score-and-max-square/", "VeloViewer: VeloViewer Explorer Score and Max Square") }}
+    {{ ref.referencesFoot() }}
+{% endblock %}
