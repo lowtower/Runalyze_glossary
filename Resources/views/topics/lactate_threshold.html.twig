@@ -1,0 +1,27 @@
+{% extends "@Glossary/_base.html.twig" %}
+
+{% import '@Glossary/_macro/references.html.twig' as ref %}
+{% import '@Glossary/_macro/see_also.html.twig' as see %}
+
+{% block glossaryHeadline %}
+    {% trans %}Lactate threshold{% endtrans %}
+{% endblock %}
+
+{% block glossaryContent %}
+    <p class="text">
+        {% trans %}The lactate threshold is the intensity above which lactate builds up in your blood faster than your body can remove it. Above it you tire quickly, below it you can keep up the effort for a long time. Regular training moves it to a faster pace.{% endtrans %}
+    </p>
+
+    <p class="text">
+        {% trans %}Runalyze shows the heart rate and the pace at the threshold that your Garmin device has newly estimated during an activity. They are estimates without a blood sample. There are also several definitions of the threshold, so values from a lab can differ.{% endtrans %}
+    </p>
+
+    {{ see.seeAlsoHead() }}
+    {{ see.seeAlsoLink(path('glossary-critical-speed'), 'Critical speed'|trans) }}
+    {{ see.seeAlsoFoot() }}
+
+    {{ ref.referencesHead() }}
+    {{ ref.singleReferenceLink("https://www8.garmin.com/manuals/webhelp/fenix66s6xpro/EN-US/GUID-3ED97FFE-025E-47EA-9C70-DD86156617BD.html", "Garmin: Lactate Threshold") }}
+    {{ ref.singleReferenceLink("https://pubmed.ncbi.nlm.nih.gov/19453206/", "Faude, O., Kindermann, W., Meyer, T.: Lactate threshold concepts: how valid are they?, Sports Med 39(6), 2009") }}
+    {{ ref.referencesFoot() }}
+{% endblock %}

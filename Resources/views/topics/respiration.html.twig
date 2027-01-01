@@ -1,20 +1,16 @@
 {% extends "@Glossary/_base.html.twig" %}
 
-{% import '@Glossary/_macro/references.html.twig' as ref %}
-
 {% block glossaryHeadline %}
-    Atmung
+    {% trans %}Respiration rate{% endtrans %}
 {% endblock %}
 
 {% block glossaryContent %}
     <p class="text">
-        Die Atemfrequenz ist ein Messwert für die Anzahl der Atemzüge pro Minute (brpm) während des Tages. Ein Atemzug umfasst sowohl das Einatmen als auch das Ausatmen. 
-        Ihr Garmin-Gerät speichern die Atmung mittels der optischen Herzfrequenztechnologie.
+        {% trans %}The respiration rate is the number of breaths per minute (brpm). One breath consists of inhaling and exhaling.{% endtrans %}
+        {% trans %}Garmin devices derive it from the heart rate measurement.{% endtrans %}
     </p>
 
     <p class="text">
-        Eine normale Atemfrequenz für Erwachsene im Ruhezustand beträgt zwischen 12 und 20 Atemzügen pro Minute (brpm). Unter Belastung kann sich das auf bis zu 50-60 Atemzügen sein.
-        Dies kann je nach Person unterschiedlich sein, und während Aktivitäten ist sie gewöhnlich höher.
+        {% trans %}Adults usually take 12 to 20 breaths per minute at rest. During exercise it can be up to 50 to 60. The values differ from person to person.{% endtrans %}
     </p>
-
 {% endblock %}

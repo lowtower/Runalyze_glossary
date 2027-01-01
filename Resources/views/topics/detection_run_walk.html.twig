@@ -1,15 +1,12 @@
 {% extends "@Glossary/_base.html.twig" %}
 
-{% import '@Glossary/_macro/references.html.twig' as ref %}
-
 {% block glossaryHeadline %}
-    Laufen-/Gehen-Erkennung
+    {% trans %}Run/walk detection{% endtrans %}
 {% endblock %}
 
 {% block glossaryContent %}
     <p class="text">
-        Das Garmin-Gerät nutzt die Schrittfrequenz (Schritte pro Minute) und die Pace während einer Aktivität, um zu ermitteln, ob du läufst, gest oder inaktiv bist.
-        <b/>
-        Derzeit wird dies von Garmin nur für Lauf-Aktivitäten unterstützt.
+        {% trans %}Garmin devices use your cadence and pace during an activity to detect whether you are running, walking or standing. Runalyze shows the time of each of them.{% endtrans %}
+        {% trans %}So far, Garmin supports this for running activities only.{% endtrans %}
     </p>
 {% endblock %}

@@ -1,0 +1,27 @@
+{% extends "@Glossary/_base.html.twig" %}
+
+{% import '@Glossary/_macro/references.html.twig' as ref %}
+{% import '@Glossary/_macro/see_also.html.twig' as see %}
+
+{% block glossaryHeadline %}
+    {% trans %}Recovery time{% endtrans %}
+{% endblock %}
+
+{% block glossaryContent %}
+    <p class="text">
+        {% trans %}The recovery time is an estimate by your Garmin device of how many hours you need until you are ready for the next hard training. Easy training is possible before.{% endtrans %}
+    </p>
+
+    <p class="text">
+        {% trans %}The estimate is based on your heart rate and your VO2max, so it becomes more accurate after some activities. It is a hint and does not replace your own feeling.{% endtrans %}
+    </p>
+
+    {{ see.seeAlsoHead() }}
+    {{ see.seeAlsoLink(path('glossary-training_load_peak'), 'Training load'|trans) }}
+    {{ see.seeAlsoLink(path('glossary-training-effect'), 'Training effect'|trans) }}
+    {{ see.seeAlsoFoot() }}
+
+    {{ ref.referencesHead() }}
+    {{ ref.singleReferenceLink("https://www8.garmin.com/manuals/webhelp/forerunner935/EN-US/GUID-DAC27D10-886A-4EA8-8339-674479E9574A.html", "Garmin: Recovery Time") }}
+    {{ ref.referencesFoot() }}
+{% endblock %}

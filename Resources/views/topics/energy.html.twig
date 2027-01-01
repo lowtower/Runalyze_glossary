@@ -1,0 +1,23 @@
+{% extends "@Glossary/_base.html.twig" %}
+
+{% import '@Glossary/_macro/references.html.twig' as ref %}
+
+{% block glossaryHeadline %}
+    {% trans %}Energy{% endtrans %}
+{% endblock %}
+
+{% block glossaryContent %}
+    <p class="text">
+        {% trans %}The energy is the number of kilocalories or kilojoules your body has used during an activity. Runalyze takes the value from the file of your device.{% endtrans %}
+        {% trans %}If it is missing, Runalyze estimates it from the heart rate, the duration, your gender, age and weight and marks it as estimated.{% endtrans %}
+    </p>
+
+    <h2>{% trans %}Energy at rest{% endtrans %}</h2>
+    <p class="text">
+        {% trans %}Some Garmin devices also store the energy at rest. This is the part your body would have used in the same time without the activity, for example for breathing and keeping warm.{% endtrans %}
+    </p>
+
+    {{ ref.referencesHead() }}
+    {{ ref.singleReferenceLink("https://pubmed.ncbi.nlm.nih.gov/15966347/", "Keytel, L. R. et al.: Prediction of energy expenditure from heart rate monitoring during submaximal exercise, J Sports Sci 23(3), 2005") }}
+    {{ ref.referencesFoot() }}
+{% endblock %}

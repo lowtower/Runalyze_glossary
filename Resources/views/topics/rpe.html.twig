@@ -9,110 +9,108 @@
 
 {% block glossaryContent %}
     <p class="text">
-        Rated Perceived Exertion (RPE) ist ein quantitatives Maß für die körperliche Anstrengung einer Aktivität.
-        Dieses Rating wird häufig in Studien verwendet und wird anhand des Borg-Ratings oder der RPE-Skala gemessen.
-        <br/>
-        Hier wird die Borg CR-Skala mit Werten von 1 - 10 verwendet.
+        {% trans %}The rate of perceived exertion (RPE) measures how hard an activity feels to you. It is often used in studies, with the scales by Gunnar Borg.{% endtrans %}
+        {% trans %}Runalyze uses the scale CR10 with values from 1 to 10.{% endtrans %}
     </p>
 
-    <h2>RPE CR10 Skala</h2>
+    <h2>{% trans %}RPE scale CR10{% endtrans %}</h2>
     <table class="gloss" style="border-collapse: collapse;">
         <thead>
             <tr>
-                <th>Stufe</th>
-                <th>Name</th>
-                <th>Beschreibung</th>
-                <th>Atmung</th>
-                <th>Dauer</th>
-                <th>Borg Skala</th>
+                <th>{% trans %}Level{% endtrans %}</th>
+                <th>{% trans %}Name{% endtrans %}</th>
+                <th>{% trans %}Description{% endtrans %}</th>
+                <th>{% trans %}Breathing{% endtrans %}</th>
+                <th>{% trans %}Duration{% endtrans %}</th>
+                <th>{% trans %}Borg scale{% endtrans %}</th>
             </tr>
         </thead>
         <tbody>
             <tr style="border: 3px solid #225ea8;">
                 <td>1</td>
-                <td>Sehr leicht</td>
-                <td>Kaum anstrengend, fast wie schlafen oder fernsehen</td>
-                <td>Gemütlich</td>
-                <td>Kann den ganzen Tag gemacht werden</td>
+                <td>{% trans %}Very light{% endtrans %}</td>
+                <td>{% trans %}Hardly any effort, almost like sleeping or watching TV{% endtrans %}</td>
+                <td>{% trans %}Comfortable{% endtrans %}</td>
+                <td>{% trans %}All day long{% endtrans %}</td>
                 <td>7 - 9</td>
             </tr>
             <tr style="border: 3px solid #41b6c4;">
                 <td>2</td>
-                <td>Leicht</td>
-                <td>Fühlt sich an als könnte man es stundenlang machen, wie gemütliches Spazieren gehen</td>
-                <td>Atmung entspannt</td>
-                <td>Stundenlang</td>
+                <td>{% trans %}Light{% endtrans %}</td>
+                <td>{% trans %}Feels as if you could go on for hours, like a leisurely walk{% endtrans %}</td>
+                <td>{% trans %}Relaxed{% endtrans %}</td>
+                <td>{% trans %}For hours{% endtrans %}</td>
                 <td>10</td>
             </tr>
             <tr style="border: 3px solid #41b6c4;">
                 <td>3</td>
-                <td>Moderat</td>
-                <td>Flottes Spazieren gehen oder ganz leicher Lauf; man kann sich noch unterhalten</td>
-                <td>Atmung ist beschleunigt, aber nicht ausser Atem</td>
-                <td>Stundenlang</td>
+                <td>{% trans %}Moderate{% endtrans %}</td>
+                <td>{% trans %}Brisk walk or very easy run, you can still talk{% endtrans %}</td>
+                <td>{% trans %}Faster, but not out of breath{% endtrans %}</td>
+                <td>{% trans %}For hours{% endtrans %}</td>
                 <td>11 - 12</td>
             </tr>
             <tr style="border: 3px solid #a1dab4;">
                 <td>4</td>
-                <td>Etwas anstrengend</td>
-                <td>Energischere Aktivität; der Puls beginnt zu steigen</td>
-                <td>Atmung härter aber nicht ausser Atem; Unterhalten ist kein Problem</td>
-                <td>Mehrere Stunden</td>
+                <td>{% trans %}Somewhat hard{% endtrans %}</td>
+                <td>{% trans %}More vigorous activity, your pulse starts to rise{% endtrans %}</td>
+                <td>{% trans %}Harder, but talking is no problem{% endtrans %}</td>
+                <td>{% trans %}Several hours{% endtrans %}</td>
                 <td>13</td>
             </tr>
             <tr style="border: 3px solid #a1dab4;">
                 <td>5</td>
-                <td>Anstrengend</td>
-                <td>Man muss sich anschieben um den Pace zu halten; kein Selbstläufer mehr; auf Dauer zunehmende Ermüdung spürbar</td>
-                <td>Man kann noch eine Unterhaltung führen aber atmet schneller</td>
-                <td>Ein paar Stunden</td>
+                <td>{% trans %}Hard{% endtrans %}</td>
+                <td>{% trans %}You have to push yourself to keep the pace and slowly get tired{% endtrans %}</td>
+                <td>{% trans %}Faster, a conversation is still possible{% endtrans %}</td>
+                <td>{% trans %}A few hours{% endtrans %}</td>
                 <td>14</td>
             </tr>
             <tr style="border: 3px solid #fecc5c;">
                 <td>6</td>
-                <td>Anstrengend</td>
-                <td>Man muss sich mehr anschieben um den Pace zu halten; es wird langsam ernst &#128521;; höherer Puls</td>
-                <td>Man kann noch eine mittlere Unterhaltung führen</td>
-                <td>Ein paar Stunden</td>
+                <td>{% trans %}Hard{% endtrans %}</td>
+                <td>{% trans %}You have to push yourself more, your pulse is higher, it is getting serious{% endtrans %}</td>
+                <td>{% trans %}A short conversation is still possible{% endtrans %}</td>
+                <td>{% trans %}A few hours{% endtrans %}</td>
                 <td>15</td>
             </tr>
             <tr style="border: 3px solid #fecc5c;">
                 <td>7</td>
-                <td>Sehr anstrengend</td>
-                <td>An der Grenze zum Ungemütlichen; aber noch machbar aber mit Anstrengung</td>
-                <td>Atmung schnell aber noch kontrolliert; kurze Sätze möglich; aber keine normale geregelte Unterhaltung</td>
-                <td>1 - 2 Stunden</td>
+                <td>{% trans %}Very hard{% endtrans %}</td>
+                <td>{% trans %}On the verge of uncomfortable, but feasible with effort{% endtrans %}</td>
+                <td>{% trans %}Fast but controlled, only short sentences are possible{% endtrans %}</td>
+                <td>{% trans %}1 - 2 hours{% endtrans %}</td>
                 <td>16 - 17</td>
             </tr>
             <tr style="border: 3px solid #fd8d3c;">
                 <td>8</td>
-                <td>Sehr anstrengend</td>
-                <td>Grenzwertiges Level der Aktivität ohne Stoppen zu müssen</td>
-                <td>Hart ein paar Sätze zu sagen</td>
-                <td>30 Minuten</td>
+                <td>{% trans %}Very hard{% endtrans %}</td>
+                <td>{% trans %}The limit of what you can do without stopping{% endtrans %}</td>
+                <td>{% trans %}It is hard to say a few sentences{% endtrans %}</td>
+                <td>{% trans %}30 minutes{% endtrans %}</td>
                 <td>18</td>
             </tr>
             <tr style="border: 3px solid #fd8d3c;">
                 <td>9</td>
-                <td>Extrem anstrengend</td>
-                <td>Es ist schwer die Belastung zu halten</td>
-                <td>Hart zu sprechen; Atmung mühsam</td>
-                <td>Ok für mehrere Minuten (Intervalle)</td>
+                <td>{% trans %}Extremely hard{% endtrans %}</td>
+                <td>{% trans %}It is difficult to keep up the effort{% endtrans %}</td>
+                <td>{% trans %}Laborious, it is hard to speak{% endtrans %}</td>
+                <td>{% trans %}Several minutes (intervals){% endtrans %}</td>
                 <td>19</td>
             </tr>
             <tr style="border: 3px solid #e31a1c;">
                 <td>10</td>
-                <td>Maximale Anstrengung</td>
-                <td>Fühlt sich an als wenn man nicht weitermachen kann; Sprinting</td>
-                <td>Ausser Atem und man kann nicht mehr reden</td>
-                <td>Nur für 20 - 30 Sekunden</td>
+                <td>{% trans %}Maximum{% endtrans %}</td>
+                <td>{% trans %}Feels as if you cannot go on, sprinting{% endtrans %}</td>
+                <td>{% trans %}Out of breath, you cannot talk any more{% endtrans %}</td>
+                <td>{% trans %}Only 20 - 30 seconds{% endtrans %}</td>
                 <td>20</td>
             </tr>
         </tbody>
     </table>
 
     {{ see.seeAlsoHead() }}
-    Die {{ see.seeAlsoLink(path('glossary-self-evaluation'), 'Selbsteinschätzung') }} der Anstrengung wird auf diese RPE 1:1 gemappt
+    {{ see.seeAlsoLink(path('glossary-self-evaluation'), 'Self-evaluation'|trans) }}
     {{ see.seeAlsoFoot() }}
 
     {{ ref.referencesHead() }}

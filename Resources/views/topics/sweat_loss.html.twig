@@ -1,0 +1,22 @@
+{% extends "@Glossary/_base.html.twig" %}
+
+{% import '@Glossary/_macro/references.html.twig' as ref %}
+
+{% block glossaryHeadline %}
+    {% trans %}Sweat loss{% endtrans %}
+{% endblock %}
+
+{% block glossaryContent %}
+    <p class="text">
+        {% trans %}The sweat loss is an estimate by your Garmin device of how much fluid you have lost during an activity, in milliliters. It is calculated from values such as the effort, the heart rate, your weight and the temperature. The sweat itself is not measured.{% endtrans %}
+    </p>
+
+    <p class="text">
+        {% trans %}You can check it with a scale: weigh yourself before and after the activity. The difference plus the amount you drank is your approximate sweat loss, where 1 kg is about 1 liter.{% endtrans %}
+    </p>
+
+    {{ ref.referencesHead() }}
+    {{ ref.singleReferenceLink("https://pubmed.ncbi.nlm.nih.gov/28332116/", "Baker, L. B.: Sweating Rate and Sweat Sodium Concentration in Athletes, Sports Med 47, 2017") }}
+    {{ ref.singleReferenceLink("https://the5krunner.com/garmin-features/physiology/sweat-loss/", "the5krunner: Garmin Sweat Loss") }}
+    {{ ref.referencesFoot() }}
+{% endblock %}

@@ -187,11 +187,11 @@
       </trans-unit>
       <trans-unit id="b987ea2468ff96549181c5f0f90c2647880d2962" resname="Maintaining training effect" approved="yes">
         <source>Maintaining training effect</source>
-        <target state="translated">Aufrechterhaltung des Trainingzustandes</target>
+        <target state="needs-review-translation">Erhaltender Trainingseffekt</target>
         <jms:reference-file line="26">/../../../../../../../../../vendor/runalyze/glossary/Resources/views/topics/training_effect.html.twig</jms:reference-file>
       </trans-unit>
-      <trans-unit id="0b3dec76e3c49497244a4f19e798eb7f864662ae" resname="Maintains cardiorespiratory fitness and builds foundation for more demanding workours in future." approved="yes">
-        <source>Maintains cardiorespiratory fitness and builds foundation for more demanding workours in future.</source>
+      <trans-unit id="92b2f3fccb1f231dac95b0e5ca260c4523be419d" resname="Maintains cardiorespiratory fitness and builds foundation for more demanding workouts in future." approved="yes">
+        <source>Maintains cardiorespiratory fitness and builds foundation for more demanding workouts in future.</source>
         <target state="translated">Erhält die kardiorespiratorische Fitness und bildet die Grundlage für ein anspruchsvolleres Training in der Zukunft.</target>
         <jms:reference-file line="27">/../../../../../../../../../vendor/runalyze/glossary/Resources/views/topics/training_effect.html.twig</jms:reference-file>
       </trans-unit>
@@ -253,7 +253,7 @@
       </trans-unit>
       <trans-unit id="91a8efd280c0c6d748c999d62d8593c161cd35e9" resname="No training effect" approved="yes">
         <source>No training effect</source>
-        <target state="translated">Kein Trainingeffekt</target>
+        <target state="needs-review-translation">Kein Trainingseffekt</target>
         <jms:reference-file line="19">/../../../../../../../../../vendor/runalyze/glossary/Resources/views/topics/training_effect.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="b5cd39eda8c2539f5722a73d7ca9f43c73f59395" resname="Notice: This calculation is based on the sum of the *all day* TRIMP value. It is based on the overall strain made a day, no matter which kind of activity has been done." approved="yes">
@@ -347,7 +347,7 @@
       </trans-unit>
       <trans-unit id="09805e31688a4fa45f4c467ce8d93209801dc81f" resname="Runalyze will import performance condition from fit files if available." approved="yes">
         <source>Runalyze will import performance condition from fit files if available.</source>
-        <target state="translated">Runalyze importiert die Leistungsbedingung aus Fit-Dateien, falls vorhanden.</target>
+        <target state="needs-review-translation">Runalyze importiert den Leistungszustand aus FIT-Dateien, falls vorhanden.</target>
         <jms:reference-file line="16">/../../../../../../../../../vendor/runalyze/glossary/Resources/views/topics/performance_condition.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="f6186b4ccf43ad1283ca8acbfcd02c9f204a2116" resname="SWOLF is a metric of swimming efficiency and is calculated as sum of time (in seconds) and stroke count for a given distance (traditionally the pool length, i.e. 50m). Stroke count is used as an indicator of effort, but it's not always a good one." approved="yes">
@@ -436,9 +436,9 @@
         <target state="translated">Die Ruheherzfrequenz ist definiert als die Herzfrequenz, wenn eine Person wach und in völliger Ruhe ist. Gut konditionierte Ausdauersportler haben typischerweise niedrigere Ruheherzfrequenzen (z.B. 30 - 50 bpm) als unsportlichere Menschen (z.B. 50 - 90 bpm).</target>
         <jms:reference-file line="11">/../../../../../../../../../vendor/runalyze/glossary/Resources/views/topics/resting_heart_rate.html.twig</jms:reference-file>
       </trans-unit>
-      <trans-unit id="9c2b27555941d608931b070240429915b609604f" resname="The training effect is a measure by Firstbeat and Garmin to evaluate the training's ffort concerning the impact on the physiology, in particular future aerobic performance. Garmin devices analyze heart rate data during activity to estimate EPOC (excess post-exercise oxygen consumption) and determine the related training effect. Training effect values are useful to control one's weekly training to prevent overtraining." approved="yes">
-        <source>The training effect is a measure by Firstbeat and Garmin to evaluate the training's ffort concerning the impact on the physiology, in particular future aerobic performance. Garmin devices analyze heart rate data during activity to estimate EPOC (excess post-exercise oxygen consumption) and determine the related training effect. Training effect values are useful to control one's weekly training to prevent overtraining.</source>
-        <target state="translated">Der Trainingseffekt ist eine Maßeinheit von Firstbeat und Garmin, um das Wohlbefinden des Trainings hinsichtlich der Auswirkungen auf die Physiologie, insbesondere der zukünftigen aeroben Leistungsfähigkeit, zu bewerten. Garmin-Geräte analysieren die Herzfrequenzdaten während der Aktivität, um den EPOC-Wert (überschüssiger Sauerstoffverbrauch nach dem Training) abzuschätzen und den damit verbundenen Trainingseffekt zu ermitteln. Trainingseffektwerte sind nützlich, um das wöchentliche Training zu kontrollieren und Übertraining zu vermeiden.</target>
+      <trans-unit id="bd144db7d9aefbe3e347523e893e00eae3105051" resname="The training effect is a measure by Firstbeat and Garmin to evaluate the training's effort concerning the impact on the physiology, in particular future aerobic performance. Garmin devices analyze heart rate data during activity to estimate EPOC (excess post-exercise oxygen consumption) and determine the related training effect. Training effect values are useful to control one's weekly training to prevent overtraining." approved="yes">
+        <source>The training effect is a measure by Firstbeat and Garmin to evaluate the training's effort concerning the impact on the physiology, in particular future aerobic performance. Garmin devices analyze heart rate data during activity to estimate EPOC (excess post-exercise oxygen consumption) and determine the related training effect. Training effect values are useful to control one's weekly training to prevent overtraining.</source>
+        <target state="needs-review-translation">Der Trainingseffekt ist eine Kennzahl von Firstbeat und Garmin, die die Wirkung eines Trainings auf den Körper bewertet, insbesondere auf die zukünftige aerobe Leistungsfähigkeit. Garmin-Geräte schätzen dafür aus der Herzfrequenz während der Aktivität die EPOC (Sauerstoffmehraufnahme nach Belastungsende). Der Trainingseffekt hilft dir, dein wöchentliches Training zu steuern und Übertraining zu vermeiden.</target>
         <jms:reference-file line="9">/../../../../../../../../../vendor/runalyze/glossary/Resources/views/topics/training_effect.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="40d2f5ad02c7df91a670ce22b98457579cd1d5b7" resname="The training monotony is a method for evaluating the similarity of the daily training and is based on the variation of the daily TRIMP values over the last seven days. The lower the variation the higher the monotony. Results underneath 1.5 are considered as recommendable, results above 2.0 as critical. To recognise overtraining, one should bear training strain in mind as that value rates monotony and training load together." approved="yes">
@@ -518,7 +518,7 @@
       </trans-unit>
       <trans-unit id="64dfbcb78066b2fb2d43b74b6d92ad9ac0dc9d5c" resname="per week" approved="yes">
         <source>per week</source>
-        <target state="translated">pro Woche</target>
+        <target state="needs-review-translation">pro Woche</target>
         <jms:reference-file line="32">/../../../../../../../../../vendor/runalyze/glossary/Resources/views/topics/training_effect.html.twig</jms:reference-file>
         <jms:reference-file line="37">/../../../../../../../../../vendor/runalyze/glossary/Resources/views/topics/training_effect.html.twig</jms:reference-file>
       </trans-unit>
@@ -645,6 +645,450 @@
       <trans-unit id="f4fdb4c2bf2ca83d5bd291c735486bacc4182321" resname="Downhill the value is less reliable: in downhill races, runners were much slower than their energy cost would have allowed. The surface, the wind and errors of the elevation data are not taken into account.">
         <source>Downhill the value is less reliable: in downhill races, runners were much slower than their energy cost would have allowed. The surface, the wind and errors of the elevation data are not taken into account.</source>
         <target state="needs-review-translation">Bergab ist der Wert weniger zuverlässig: In Bergabrennen waren die Läufer viel langsamer, als es ihr Energieverbrauch erlaubt hätte. Untergrund, Wind und Fehler der Höhendaten bleiben unberücksichtigt.</target>
+      </trans-unit>
+      <trans-unit id="bafe2b9ec97396dba868d13a4f4e59e5a3a1918e" resname="The training load is a number that shows how much a training affects your body. Garmin calculates it for each activity from the estimated EPOC and adds up the activities of several days to the load of your training.">
+        <source>The training load is a number that shows how much a training affects your body. Garmin calculates it for each activity from the estimated EPOC and adds up the activities of several days to the load of your training.</source>
+        <target state="needs-review-translation">Die Trainingsbelastung ist eine Zahl, die angibt, wie stark sich ein Training auf deinen Körper auswirkt. Garmin berechnet sie für jede Aktivität aus der geschätzten EPOC und fasst die Aktivitäten mehrerer Tage zur Belastung deines Trainings zusammen.</target>
+      </trans-unit>
+      <trans-unit id="70a004c51dddb51beefad5108fd964776ffb5314" resname="Training load and EPOC">
+        <source>Training load and EPOC</source>
+        <target state="needs-review-translation">Belastung und EPOC</target>
+      </trans-unit>
+      <trans-unit id="edb242ae8093d14bf0183c366e9cfb34b46b1f60" resname="After a training your body takes in more oxygen than at rest. This is called excess post-exercise oxygen consumption (EPOC) or afterburn effect.">
+        <source>After a training your body takes in more oxygen than at rest. This is called excess post-exercise oxygen consumption (EPOC) or afterburn effect.</source>
+        <target state="needs-review-translation">Nach einem Training nimmt dein Körper mehr Sauerstoff auf als im Ruhezustand. Das heißt Sauerstoffmehraufnahme nach Belastungsende (EPOC, excess post-exercise oxygen consumption) oder Nachbrenneffekt.</target>
+      </trans-unit>
+      <trans-unit id="5714cf2197bff5ab4c1fdfc9f9cf8b0bd5edd16b" resname="As oxygen is directly related to the energy used, EPOC shows how much your body has to do to get back to its normal level.">
+        <source>As oxygen is directly related to the energy used, EPOC shows how much your body has to do to get back to its normal level.</source>
+        <target state="needs-review-translation">Da der Sauerstoff direkt mit der verbrauchten Energie zusammenhängt, zeigt die EPOC, wie viel dein Körper leisten muss, um wieder sein normales Niveau zu erreichen.</target>
+      </trans-unit>
+      <trans-unit id="cf4867ca1160a526377386dcb27b504fae13e218" resname="Use for your training">
+        <source>Use for your training</source>
+        <target state="needs-review-translation">Nutzen für dein Training</target>
+      </trans-unit>
+      <trans-unit id="59990acb9add88a10a807dc2d120e994c2ecf81b" resname="With the training load you can compare how demanding different activities were. Higher values usually mean a stronger stimulus, but a balanced mix of higher and lower values gives you the time to recover.">
+        <source>With the training load you can compare how demanding different activities were. Higher values usually mean a stronger stimulus, but a balanced mix of higher and lower values gives you the time to recover.</source>
+        <target state="needs-review-translation">Mit der Trainingsbelastung kannst du vergleichen, wie fordernd verschiedene Aktivitäten waren. Höhere Werte bedeuten meist einen stärkeren Reiz, aber erst eine ausgewogene Mischung aus höheren und niedrigeren Werten lässt dir Zeit zur Erholung.</target>
+      </trans-unit>
+      <trans-unit id="9f631077e8323eff015b4d1bd8e4f86b476be042" resname="Run/walk detection">
+        <source>Run/walk detection</source>
+        <target state="needs-review-translation">Laufen-/Gehen-Erkennung</target>
+      </trans-unit>
+      <trans-unit id="919b2edbe799b9a8cde0b726b7104760d4323efe" resname="Garmin devices use your cadence and pace during an activity to detect whether you are running, walking or standing. Runalyze shows the time of each of them.">
+        <source>Garmin devices use your cadence and pace during an activity to detect whether you are running, walking or standing. Runalyze shows the time of each of them.</source>
+        <target state="needs-review-translation">Garmin-Geräte nutzen deine Schrittfrequenz und dein Tempo während einer Aktivität, um zu erkennen, ob du läufst, gehst oder stehst. Runalyze zeigt die jeweilige Zeit an.</target>
+      </trans-unit>
+      <trans-unit id="d2cdb156a1484ea80e0369b7b428b72fe523056d" resname="So far, Garmin supports this for running activities only.">
+        <source>So far, Garmin supports this for running activities only.</source>
+        <target state="needs-review-translation">Bisher unterstützt Garmin dies nur für Laufaktivitäten.</target>
+      </trans-unit>
+      <trans-unit id="2731eac7d29389d6b672a7d08c65b3d51873a063" resname="The respiration rate is the number of breaths per minute (brpm). One breath consists of inhaling and exhaling.">
+        <source>The respiration rate is the number of breaths per minute (brpm). One breath consists of inhaling and exhaling.</source>
+        <target state="needs-review-translation">Die Atemfrequenz ist die Anzahl der Atemzüge pro Minute (brpm). Ein Atemzug umfasst das Einatmen und das Ausatmen.</target>
+      </trans-unit>
+      <trans-unit id="ce476c0e9f661c71bd5b970c562ceb8e9bf4a5bc" resname="Garmin devices derive it from the heart rate measurement.">
+        <source>Garmin devices derive it from the heart rate measurement.</source>
+        <target state="needs-review-translation">Garmin-Geräte leiten sie aus der Messung der Herzfrequenz ab.</target>
+      </trans-unit>
+      <trans-unit id="e137b6560e8ea298efa87f8602063cea30fd2ab0" resname="Adults usually take 12 to 20 breaths per minute at rest. During exercise it can be up to 50 to 60. The values differ from person to person.">
+        <source>Adults usually take 12 to 20 breaths per minute at rest. During exercise it can be up to 50 to 60. The values differ from person to person.</source>
+        <target state="needs-review-translation">Erwachsene machen in Ruhe normalerweise 12 bis 20 Atemzüge pro Minute. Unter Belastung können es bis zu 50 bis 60 sein. Die Werte unterscheiden sich von Person zu Person.</target>
+      </trans-unit>
+      <trans-unit id="008d19f9995c70e6a0f846bf50bef644daf04a72" resname="Self-evaluation">
+        <source>Self-evaluation</source>
+        <target state="needs-review-translation">Selbsteinschätzung</target>
+      </trans-unit>
+      <trans-unit id="bae2f8c90524cec616925cff8d1ea4790118cdf4" resname="After an activity you can rate on your watch how hard it was and how you felt. This adds something to your training log that no sensor can measure.">
+        <source>After an activity you can rate on your watch how hard it was and how you felt. This adds something to your training log that no sensor can measure.</source>
+        <target state="needs-review-translation">Nach einer Aktivität kannst du auf deiner Uhr bewerten, wie anstrengend sie war und wie du dich gefühlt hast. Das ergänzt dein Trainingstagebuch um etwas, das kein Sensor messen kann.</target>
+      </trans-unit>
+      <trans-unit id="44a0c905804fe427bd860a63a75bf56d3f0fdb6e" resname="How hard was the training for you? The scale goes from 1 to 10:">
+        <source>How hard was the training for you? The scale goes from 1 to 10:</source>
+        <target state="needs-review-translation">Wie anstrengend war das Training für dich? Die Skala reicht von 1 bis 10:</target>
+      </trans-unit>
+      <trans-unit id="a8df2fec28d8948a0326722029c7492b88ee4fbe" resname="Maximum">
+        <source>Maximum</source>
+        <target state="needs-review-translation">Maximum</target>
+      </trans-unit>
+      <trans-unit id="a6c41a032277fcfb75bc18749d63c9d5744b6f30" resname="Runalyze uses this value as the RPE of the activity, unless it has detected the activity type from it.">
+        <source>Runalyze uses this value as the RPE of the activity, unless it has detected the activity type from it.</source>
+        <target state="needs-review-translation">Runalyze verwendet diesen Wert als RPE der Aktivität, außer wenn es daran den Trainingstyp erkannt hat.</target>
+      </trans-unit>
+      <trans-unit id="0104d2551252dca5b0e3a48e8626272209e5e6e7" resname="Everyone has good and bad days. If you note how you felt, you can find patterns later, for example why you were strong on one day and weak on the next, and plan your training accordingly.">
+        <source>Everyone has good and bad days. If you note how you felt, you can find patterns later, for example why you were strong on one day and weak on the next, and plan your training accordingly.</source>
+        <target state="needs-review-translation">Alle haben gute und schlechte Tage. Wenn du festhältst, wie du dich gefühlt hast, kannst du später Muster erkennen, zum Beispiel warum du an einem Tag stark und am nächsten schwach warst, und dein Training danach planen.</target>
+      </trans-unit>
+      <trans-unit id="60464a3c1b1c8b0dd5eaf95e6f0b0866f176b0ac" resname="The watch shows the value within the first 6 to 20 minutes of an activity and updates it until the end. At the end of a long training it can show how tired you are.">
+        <source>The watch shows the value within the first 6 to 20 minutes of an activity and updates it until the end. At the end of a long training it can show how tired you are.</source>
+        <target state="needs-review-translation">Die Uhr zeigt den Wert in den ersten 6 bis 20 Minuten einer Aktivität an und aktualisiert ihn bis zum Ende. Am Ende eines langen Trainings kann er zeigen, wie müde du bist.</target>
+      </trans-unit>
+      <trans-unit id="63c904559993935c470f516c8b549ca7f3640dbb" resname="Performance">
+        <source>Performance</source>
+        <target state="needs-review-translation">Leistung</target>
+      </trans-unit>
+      <trans-unit id="1aafbf548bd1d2374a972243c72d497a1de66287" resname="Excellent">
+        <source>Excellent</source>
+        <target state="needs-review-translation">Ausgezeichnet</target>
+      </trans-unit>
+      <trans-unit id="61dedcf053ff33692baacbf7789c5d7195d9acbe" resname="Good">
+        <source>Good</source>
+        <target state="needs-review-translation">Gut</target>
+      </trans-unit>
+      <trans-unit id="e6ab7982fa5d5e8fceb52c9b3af93556aeacbae7" resname="Baseline">
+        <source>Baseline</source>
+        <target state="needs-review-translation">Ausgangszustand</target>
+      </trans-unit>
+      <trans-unit id="64b985898db9aeee04705b1010ea6d50df966aea" resname="Fair">
+        <source>Fair</source>
+        <target state="needs-review-translation">Ausreichend</target>
+      </trans-unit>
+      <trans-unit id="4e0fa4378f156cad66cfbf7d71b25358ca992e98" resname="Poor">
+        <source>Poor</source>
+        <target state="needs-review-translation">Schlecht</target>
+      </trans-unit>
+      <trans-unit id="50eb668749308a6051b9f848919fad3cb2551394" resname="Aerobic training effect">
+        <source>Aerobic training effect</source>
+        <target state="needs-review-translation">Aerober Trainingseffekt</target>
+      </trans-unit>
+      <trans-unit id="e255de9102f57a363a8dd15c44a6135354ddd023" resname="The aerobic training effect shows how the overall intensity affects your endurance. It is based on the heart rate. Steady training with moderate effort and intervals of more than 180 seconds increase it.">
+        <source>The aerobic training effect shows how the overall intensity affects your endurance. It is based on the heart rate. Steady training with moderate effort and intervals of more than 180 seconds increase it.</source>
+        <target state="needs-review-translation">Der aerobe Trainingseffekt zeigt, wie sich die gesamte Intensität auf deine Ausdauer auswirkt. Er beruht auf der Herzfrequenz. Gleichmäßiges Training mit mäßiger Anstrengung und Intervalle von mehr als 180 Sekunden erhöhen ihn.</target>
+      </trans-unit>
+      <trans-unit id="fa7a2eaec7131406ba679e28475a4886ef58eb39" resname="Anaerobic training effect">
+        <source>Anaerobic training effect</source>
+        <target state="needs-review-translation">Anaerober Trainingseffekt</target>
+      </trans-unit>
+      <trans-unit id="db2b57af4fc4c41037d93ce60d2c328f0e360a06" resname="The anaerobic training effect shows how the training affects your ability to work at very high intensity. It is based on the heart rate and the speed or power. Repeated hard intervals of 10 to 120 seconds increase it.">
+        <source>The anaerobic training effect shows how the training affects your ability to work at very high intensity. It is based on the heart rate and the speed or power. Repeated hard intervals of 10 to 120 seconds increase it.</source>
+        <target state="needs-review-translation">Der anaerobe Trainingseffekt zeigt, wie sich das Training auf deine Fähigkeit zu sehr hoher Intensität auswirkt. Er beruht auf der Herzfrequenz und der Geschwindigkeit oder Leistung. Wiederholte harte Intervalle von 10 bis 120 Sekunden erhöhen ihn.</target>
+      </trans-unit>
+      <trans-unit id="709543a2d5460bbca045dc35f135ae1b1cab32bb" resname="Primary benefit">
+        <source>Primary benefit</source>
+        <target state="needs-review-translation">Hauptnutzen</target>
+      </trans-unit>
+      <trans-unit id="ab73dd8610f96f04a7a5df84156cf406f9692482" resname="Newer Garmin devices also name the primary benefit of an activity:">
+        <source>Newer Garmin devices also name the primary benefit of an activity:</source>
+        <target state="needs-review-translation">Neuere Garmin-Geräte nennen außerdem den Hauptnutzen einer Aktivität:</target>
+      </trans-unit>
+      <trans-unit id="5722616de665ff380746b1527be9a28363644cd8" resname="Improves your speed in very short, maximal efforts.">
+        <source>Improves your speed in very short, maximal efforts.</source>
+        <target state="needs-review-translation">Verbessert deine Schnelligkeit bei sehr kurzen, maximalen Belastungen.</target>
+      </trans-unit>
+      <trans-unit id="638e31acf5c0896f5d58c3fd4d16872447b54d89" resname="Improves your ability to repeat hard, short efforts.">
+        <source>Improves your ability to repeat hard, short efforts.</source>
+        <target state="needs-review-translation">Verbessert deine Fähigkeit, harte, kurze Belastungen zu wiederholen.</target>
+      </trans-unit>
+      <trans-unit id="f8c95b6bceb92e485f720e1cc6fa30329a2f12f2" resname="High aerobic">
+        <source>High aerobic</source>
+        <target state="needs-review-translation">Hoch aerob</target>
+      </trans-unit>
+      <trans-unit id="30d2aea7f5ad6801c34a16e0b6e644ca855e2f5a" resname="The activity was intense enough to improve your maximal oxygen uptake.">
+        <source>The activity was intense enough to improve your maximal oxygen uptake.</source>
+        <target state="needs-review-translation">Die Aktivität war intensiv genug, um deine maximale Sauerstoffaufnahme zu verbessern.</target>
+      </trans-unit>
+      <trans-unit id="d47b4f4a7ee5c3d311a95675f2bf9ab49cd7f3e4" resname="Improves your muscular endurance and your resistance to fatigue, so that you can keep up a hard effort for longer.">
+        <source>Improves your muscular endurance and your resistance to fatigue, so that you can keep up a hard effort for longer.</source>
+        <target state="needs-review-translation">Verbessert deine muskuläre Ausdauer und deine Widerstandsfähigkeit gegen Ermüdung, sodass du eine harte Anstrengung länger durchhältst.</target>
+      </trans-unit>
+      <trans-unit id="13918299342717c579ec26d70d192eabe4b4d3f3" resname="Improves your ability to keep up a moderate pace for longer.">
+        <source>Improves your ability to keep up a moderate pace for longer.</source>
+        <target state="needs-review-translation">Verbessert deine Fähigkeit, ein mäßiges Tempo länger beizubehalten.</target>
+      </trans-unit>
+      <trans-unit id="ef7181d210d41b89b5f68356afc9844075c1d6f1" resname="Low aerobic">
+        <source>Low aerobic</source>
+        <target state="needs-review-translation">Leicht aerob</target>
+      </trans-unit>
+      <trans-unit id="57f2ed08fda804cb54ea0f8bbdd684a768e9ee0f" resname="The activity was long and easy enough to improve your endurance.">
+        <source>The activity was long and easy enough to improve your endurance.</source>
+        <target state="needs-review-translation">Die Aktivität war lang und locker genug, um deine Ausdauer zu verbessern.</target>
+      </trans-unit>
+      <trans-unit id="a12d521ee7a3354928476950f50f144c15beaa4c" resname="The activity was so easy that it helps you to recover.">
+        <source>The activity was so easy that it helps you to recover.</source>
+        <target state="needs-review-translation">Die Aktivität war so locker, dass sie dir bei der Erholung hilft.</target>
+      </trans-unit>
+      <trans-unit id="ce5697b1485c28043c7f0996b34a7f7cb10c3e33" resname="The running dynamics describe your running style. The colors compare you with other runners: purple and blue are typical of fast and experienced runners, orange and red of slower ones. The limits come from Garmin and can differ slightly between watches.">
+        <source>The running dynamics describe your running style. The colors compare you with other runners: purple and blue are typical of fast and experienced runners, orange and red of slower ones. The limits come from Garmin and can differ slightly between watches.</source>
+        <target state="needs-review-translation">Die Laufdynamik beschreibt deinen Laufstil. Die Farben vergleichen dich mit anderen: Violett und Blau sind typisch für schnelle und erfahrene Läufer, Orange und Rot für langsamere. Die Grenzen stammen von Garmin und können je nach Uhr leicht abweichen.</target>
+      </trans-unit>
+      <trans-unit id="e17133cee672e131b202e2c0cb4954dbfcfcf655" resname="Running cadence">
+        <source>Running cadence</source>
+        <target state="needs-review-translation">Schrittfrequenz</target>
+      </trans-unit>
+      <trans-unit id="b6b26c7202985280956c4d3facb1a835a1dbf5c6" resname="The running cadence is the number of steps per minute (spm) with both feet. Experienced runners usually have a higher cadence, and 180 spm is often named as a goal. Taller runners often have a slightly lower one.">
+        <source>The running cadence is the number of steps per minute (spm) with both feet. Experienced runners usually have a higher cadence, and 180 spm is often named as a goal. Taller runners often have a slightly lower one.</source>
+        <target state="needs-review-translation">Die Schrittfrequenz ist die Anzahl der Schritte pro Minute (spm) mit beiden Füßen. Erfahrene Läufer haben meist eine höhere Schrittfrequenz, und oft werden 180 spm als Ziel genannt. Bei größeren Läufern ist sie oft etwas niedriger.</target>
+      </trans-unit>
+      <trans-unit id="9f4fd703515a1b0ddd37c532696850ab23e8bf9b" resname="With a higher cadence the vertical oscillation is usually lower and the ground contact time shorter.">
+        <source>With a higher cadence the vertical oscillation is usually lower and the ground contact time shorter.</source>
+        <target state="needs-review-translation">Bei einer höheren Schrittfrequenz ist die vertikale Bewegung meist geringer und die Bodenkontaktzeit kürzer.</target>
+      </trans-unit>
+      <trans-unit id="1d0c8304baedcf8e3a78982c2e7c0b04622bf2a0" resname="Color">
+        <source>Color</source>
+        <target state="needs-review-translation">Farbe</target>
+      </trans-unit>
+      <trans-unit id="32576f4fedc07f63020353af6a8aac66c4452c4c" resname="Purple">
+        <source>Purple</source>
+        <target state="needs-review-translation">Violett</target>
+      </trans-unit>
+      <trans-unit id="7d44bc449c2a26374800a503f10f3d8949505f40" resname="Blue">
+        <source>Blue</source>
+        <target state="needs-review-translation">Blau</target>
+      </trans-unit>
+      <trans-unit id="933bf21afdd55a0d2283845fed0e7bbdd1f5db49" resname="Green">
+        <source>Green</source>
+        <target state="needs-review-translation">Grün</target>
+      </trans-unit>
+      <trans-unit id="09fb6aaba7940a7b7ffdbc9cbb9b3498303c1bad" resname="Orange">
+        <source>Orange</source>
+        <target state="needs-review-translation">Orange</target>
+      </trans-unit>
+      <trans-unit id="cc9db3a795571c7e71f45670a1da7ff49b5f1557" resname="Red">
+        <source>Red</source>
+        <target state="needs-review-translation">Rot</target>
+      </trans-unit>
+      <trans-unit id="1ee8e0bd4db87ea6b469b8d865d5f60cb0af3d08" resname="The vertical ratio is the vertical oscillation divided by the stride length, in percent. The stride length is the benefit of a step and the vertical oscillation its cost, so a low value means an efficient running style.">
+        <source>The vertical ratio is the vertical oscillation divided by the stride length, in percent. The stride length is the benefit of a step and the vertical oscillation its cost, so a low value means an efficient running style.</source>
+        <target state="needs-review-translation">Das vertikale Verhältnis ist die vertikale Bewegung geteilt durch die Schrittlänge, in Prozent. Die Schrittlänge ist der Nutzen eines Schrittes und die vertikale Bewegung sind seine Kosten, ein niedriger Wert steht also für einen effizienten Laufstil.</target>
+      </trans-unit>
+      <trans-unit id="4a99e8635f075fc8b313a84ce87e7bd41c71de08" resname="The vertical oscillation shows how much your body moves up and down with each step, in centimeters. Many coaches prefer a low value, because less energy goes into the movement upwards and the load at landing is usually lower.">
+        <source>The vertical oscillation shows how much your body moves up and down with each step, in centimeters. Many coaches prefer a low value, because less energy goes into the movement upwards and the load at landing is usually lower.</source>
+        <target state="needs-review-translation">Die vertikale Bewegung zeigt, wie stark sich dein Körper bei jedem Schritt auf und ab bewegt, in Zentimetern. Viele Trainer bevorzugen einen niedrigen Wert, weil weniger Energie in die Bewegung nach oben fließt und die Belastung beim Aufsetzen meist geringer ist.</target>
+      </trans-unit>
+      <trans-unit id="498657fc5ea62542df8ca709438aafc7c5473b0c" resname="It often increases a little with the pace, which the vertical ratio takes into account.">
+        <source>It often increases a little with the pace, which the vertical ratio takes into account.</source>
+        <target state="needs-review-translation">Mit dem Tempo nimmt sie oft etwas zu, was das vertikale Verhältnis berücksichtigt.</target>
+      </trans-unit>
+      <trans-unit id="4787db81ccf3d0b058f5e59176c789a067e8a35f" resname="The ground contact time is the time your foot spends on the ground with each step, in milliseconds. It is particularly short for elite runners, and almost all experienced runners are below 300 ms.">
+        <source>The ground contact time is the time your foot spends on the ground with each step, in milliseconds. It is particularly short for elite runners, and almost all experienced runners are below 300 ms.</source>
+        <target state="needs-review-translation">Die Bodenkontaktzeit ist die Zeit, die dein Fuß bei jedem Schritt am Boden verbringt, in Millisekunden. Bei Eliteläufern ist sie besonders kurz, und fast alle erfahrenen Läufer liegen unter 300 ms.</target>
+      </trans-unit>
+      <trans-unit id="fcfa47bd366908ae862e9ac6d264b39c1be08349" resname="The balance compares the ground contact times of your left and right foot and shows how symmetrically you run. An even balance of 50/50 is best for most people.">
+        <source>The balance compares the ground contact times of your left and right foot and shows how symmetrically you run. An even balance of 50/50 is best for most people.</source>
+        <target state="needs-review-translation">Die Balance vergleicht die Bodenkontaktzeiten deines linken und rechten Fußes und zeigt, wie symmetrisch du läufst. Ein ausgeglichenes Verhältnis von 50/50 ist für die meisten am besten.</target>
+      </trans-unit>
+      <trans-unit id="82342d7deb75e129bb6e58e9925ed7333446bdf7" resname="Many runners notice a larger difference uphill and downhill, in fast sections or when they are tired. Some also see a connection with injuries.">
+        <source>Many runners notice a larger difference uphill and downhill, in fast sections or when they are tired. Some also see a connection with injuries.</source>
+        <target state="needs-review-translation">Viele Läufer bemerken einen größeren Unterschied bergauf und bergab, bei schnellen Abschnitten oder bei Müdigkeit. Manche sehen auch einen Zusammenhang mit Verletzungen.</target>
+      </trans-unit>
+      <trans-unit id="f000ab65db5c957d8a8ceb3e6fbe2a581a8dcc27" resname="The rate of perceived exertion (RPE) measures how hard an activity feels to you. It is often used in studies, with the scales by Gunnar Borg.">
+        <source>The rate of perceived exertion (RPE) measures how hard an activity feels to you. It is often used in studies, with the scales by Gunnar Borg.</source>
+        <target state="needs-review-translation">Die empfundene Anstrengung (RPE) misst, wie anstrengend sich eine Aktivität für dich anfühlt. Sie wird häufig in Studien verwendet, mit den Skalen von Gunnar Borg.</target>
+      </trans-unit>
+      <trans-unit id="66f20b32b90d9f2e8612079d68e143bda52a4787" resname="Runalyze uses the scale CR10 with values from 1 to 10.">
+        <source>Runalyze uses the scale CR10 with values from 1 to 10.</source>
+        <target state="needs-review-translation">Runalyze verwendet die Skala CR10 mit Werten von 1 bis 10.</target>
+      </trans-unit>
+      <trans-unit id="6320126558d4fbf72ebc329d3891f87d93d2f267" resname="RPE scale CR10">
+        <source>RPE scale CR10</source>
+        <target state="needs-review-translation">RPE-Skala CR10</target>
+      </trans-unit>
+      <trans-unit id="7c7f5d049fad2569721d446c4a811f9bd5da5393" resname="Level">
+        <source>Level</source>
+        <target state="needs-review-translation">Stufe</target>
+      </trans-unit>
+      <trans-unit id="034ef6b25153e5fb3512fe0801d7f32eb928e322" resname="Breathing">
+        <source>Breathing</source>
+        <target state="needs-review-translation">Atmung</target>
+      </trans-unit>
+      <trans-unit id="4a206efc5caac19fb46b5e6091e5959232c86563" resname="Borg scale">
+        <source>Borg scale</source>
+        <target state="needs-review-translation">Borg-Skala</target>
+      </trans-unit>
+      <trans-unit id="5b77eaca626b989177df0c336a053cbdad03cbec" resname="Hardly any effort, almost like sleeping or watching TV">
+        <source>Hardly any effort, almost like sleeping or watching TV</source>
+        <target state="needs-review-translation">Kaum anstrengend, fast wie schlafen oder fernsehen</target>
+      </trans-unit>
+      <trans-unit id="2313707a4e5c0ac2180099981cd85e045727868f" resname="Comfortable">
+        <source>Comfortable</source>
+        <target state="needs-review-translation">Gemütlich</target>
+      </trans-unit>
+      <trans-unit id="f8bab4fb7d0330e15636ca0c1eeebc0a79a96b3d" resname="All day long">
+        <source>All day long</source>
+        <target state="needs-review-translation">Den ganzen Tag</target>
+      </trans-unit>
+      <trans-unit id="024b97798d52d939965b2c9ac05b8195d5b87ecf" resname="Feels as if you could go on for hours, like a leisurely walk">
+        <source>Feels as if you could go on for hours, like a leisurely walk</source>
+        <target state="needs-review-translation">Fühlt sich an, als könntest du es stundenlang machen, wie gemütliches Spazierengehen</target>
+      </trans-unit>
+      <trans-unit id="c3f873fa572938af563f308f4ce2b724544d4967" resname="Relaxed">
+        <source>Relaxed</source>
+        <target state="needs-review-translation">Entspannt</target>
+      </trans-unit>
+      <trans-unit id="26268ea30d71e82ffe3c055d5638c12decefe362" resname="For hours">
+        <source>For hours</source>
+        <target state="needs-review-translation">Stundenlang</target>
+      </trans-unit>
+      <trans-unit id="c6ebaff5cb547938b580c4371330b4ea4e40f866" resname="Brisk walk or very easy run, you can still talk">
+        <source>Brisk walk or very easy run, you can still talk</source>
+        <target state="needs-review-translation">Flottes Spazierengehen oder ganz leichter Lauf, du kannst dich noch unterhalten</target>
+      </trans-unit>
+      <trans-unit id="95c1ec83a4e347932ab2b5d1ef13198add91cdee" resname="Faster, but not out of breath">
+        <source>Faster, but not out of breath</source>
+        <target state="needs-review-translation">Beschleunigt, aber nicht außer Atem</target>
+      </trans-unit>
+      <trans-unit id="f5723da2b48313900fdd30ba01f26170e462b58f" resname="More vigorous activity, your pulse starts to rise">
+        <source>More vigorous activity, your pulse starts to rise</source>
+        <target state="needs-review-translation">Energischere Aktivität, dein Puls beginnt zu steigen</target>
+      </trans-unit>
+      <trans-unit id="3d69866107e4ae44adb1562ad014deba6d3a4d28" resname="Harder, but talking is no problem">
+        <source>Harder, but talking is no problem</source>
+        <target state="needs-review-translation">Schwerer, aber Unterhalten ist kein Problem</target>
+      </trans-unit>
+      <trans-unit id="2b142826d62816d18da88e39fea4e7574222dee8" resname="Several hours">
+        <source>Several hours</source>
+        <target state="needs-review-translation">Mehrere Stunden</target>
+      </trans-unit>
+      <trans-unit id="d0ceee466dadd4b5c4305e4ddacd166099840f98" resname="You have to push yourself to keep the pace and slowly get tired">
+        <source>You have to push yourself to keep the pace and slowly get tired</source>
+        <target state="needs-review-translation">Du musst dich anschieben, um das Tempo zu halten, und wirst langsam müde</target>
+      </trans-unit>
+      <trans-unit id="e3fce6a1da627496a7b0de3dacf470b43830794b" resname="Faster, a conversation is still possible">
+        <source>Faster, a conversation is still possible</source>
+        <target state="needs-review-translation">Schneller, eine Unterhaltung ist noch möglich</target>
+      </trans-unit>
+      <trans-unit id="f14a04e6ff34caf9b44eff7dff2b77a945d28e0a" resname="A few hours">
+        <source>A few hours</source>
+        <target state="needs-review-translation">Ein paar Stunden</target>
+      </trans-unit>
+      <trans-unit id="3ee72bbb2ee637768b7b9e8ea666f03a7db20c15" resname="You have to push yourself more, your pulse is higher, it is getting serious">
+        <source>You have to push yourself more, your pulse is higher, it is getting serious</source>
+        <target state="needs-review-translation">Du musst dich stärker anschieben, dein Puls ist höher, es wird langsam ernst</target>
+      </trans-unit>
+      <trans-unit id="369e4dc151dabd06849c75f7f3f53a34cf954338" resname="A short conversation is still possible">
+        <source>A short conversation is still possible</source>
+        <target state="needs-review-translation">Eine kurze Unterhaltung ist noch möglich</target>
+      </trans-unit>
+      <trans-unit id="a47367cdbd9bb00034b29a4828b8ab8a54af481c" resname="On the verge of uncomfortable, but feasible with effort">
+        <source>On the verge of uncomfortable, but feasible with effort</source>
+        <target state="needs-review-translation">An der Grenze zum Ungemütlichen, aber mit Anstrengung machbar</target>
+      </trans-unit>
+      <trans-unit id="0ba62f3a61335d50d74f8d49a0dfa1afd490197f" resname="Fast but controlled, only short sentences are possible">
+        <source>Fast but controlled, only short sentences are possible</source>
+        <target state="needs-review-translation">Schnell, aber kontrolliert, nur kurze Sätze sind möglich</target>
+      </trans-unit>
+      <trans-unit id="db84294fb92ebb96505f4da9c149dad5a8260ed4" resname="1 - 2 hours">
+        <source>1 - 2 hours</source>
+        <target state="needs-review-translation">1 - 2 Stunden</target>
+      </trans-unit>
+      <trans-unit id="3f23b28870b1756b8b4d80fcb2ba81a56fdd32b3" resname="The limit of what you can do without stopping">
+        <source>The limit of what you can do without stopping</source>
+        <target state="needs-review-translation">Die Grenze dessen, was du ohne Pause schaffst</target>
+      </trans-unit>
+      <trans-unit id="f05c56c80c4e3d92df4ebd2b421fa17389430611" resname="It is hard to say a few sentences">
+        <source>It is hard to say a few sentences</source>
+        <target state="needs-review-translation">Es ist schwer, ein paar Sätze zu sagen</target>
+      </trans-unit>
+      <trans-unit id="31bbe8890d28d183f8f7f2c160fa892c444c0ec7" resname="30 minutes">
+        <source>30 minutes</source>
+        <target state="needs-review-translation">30 Minuten</target>
+      </trans-unit>
+      <trans-unit id="6cd8cf82f36492ae16fa05b028f959aa3544fc97" resname="It is difficult to keep up the effort">
+        <source>It is difficult to keep up the effort</source>
+        <target state="needs-review-translation">Es ist schwer, die Belastung zu halten</target>
+      </trans-unit>
+      <trans-unit id="f3bb4af3bf955687285ed42da56bfd3c9e6cdba9" resname="Laborious, it is hard to speak">
+        <source>Laborious, it is hard to speak</source>
+        <target state="needs-review-translation">Mühsam, Sprechen fällt schwer</target>
+      </trans-unit>
+      <trans-unit id="7c6b14bfcec600663f54d8d815404844a38f90de" resname="Several minutes (intervals)">
+        <source>Several minutes (intervals)</source>
+        <target state="needs-review-translation">Mehrere Minuten (Intervalle)</target>
+      </trans-unit>
+      <trans-unit id="bc2fe642385128ff0f349c3a388b60593c9f90aa" resname="Feels as if you cannot go on, sprinting">
+        <source>Feels as if you cannot go on, sprinting</source>
+        <target state="needs-review-translation">Fühlt sich an, als könntest du nicht weitermachen, Sprint</target>
+      </trans-unit>
+      <trans-unit id="248d769126f4392ede0599f5b1999f6df48663a2" resname="Out of breath, you cannot talk any more">
+        <source>Out of breath, you cannot talk any more</source>
+        <target state="needs-review-translation">Außer Atem, du kannst nicht mehr reden</target>
+      </trans-unit>
+      <trans-unit id="369b2668ab6e96540aa2e8556ddab70e04408ace" resname="Only 20 - 30 seconds">
+        <source>Only 20 - 30 seconds</source>
+        <target state="needs-review-translation">Nur 20 - 30 Sekunden</target>
+      </trans-unit>
+      <trans-unit id="c0666602988bb25d430d9d844c50d61224ec61a6" resname="Lactate threshold">
+        <source>Lactate threshold</source>
+        <target state="needs-review-translation">Laktatschwelle</target>
+      </trans-unit>
+      <trans-unit id="86124bd3c8740679bdeeb1bd84acfd8553ed30f9" resname="The lactate threshold is the intensity above which lactate builds up in your blood faster than your body can remove it. Above it you tire quickly, below it you can keep up the effort for a long time. Regular training moves it to a faster pace.">
+        <source>The lactate threshold is the intensity above which lactate builds up in your blood faster than your body can remove it. Above it you tire quickly, below it you can keep up the effort for a long time. Regular training moves it to a faster pace.</source>
+        <target state="needs-review-translation">Die Laktatschwelle ist die Intensität, ab der sich Laktat schneller in deinem Blut ansammelt, als dein Körper es abbauen kann. Darüber ermüdest du schnell, darunter kannst du die Belastung lange durchhalten. Regelmäßiges Training verschiebt sie zu einem schnelleren Tempo.</target>
+      </trans-unit>
+      <trans-unit id="fba208e2923e34b6b739b9adafaec3d844f4d87c" resname="Runalyze shows the heart rate and the pace at the threshold that your Garmin device has newly estimated during an activity. They are estimates without a blood sample. There are also several definitions of the threshold, so values from a lab can differ.">
+        <source>Runalyze shows the heart rate and the pace at the threshold that your Garmin device has newly estimated during an activity. They are estimates without a blood sample. There are also several definitions of the threshold, so values from a lab can differ.</source>
+        <target state="needs-review-translation">Runalyze zeigt die Herzfrequenz und das Tempo an der Schwelle, die dein Garmin-Gerät während einer Aktivität neu geschätzt hat. Es sind Schätzungen ohne Blutprobe. Außerdem gibt es mehrere Definitionen der Schwelle, sodass Werte aus dem Labor abweichen können.</target>
+      </trans-unit>
+      <trans-unit id="1b2cec1112adcde802661bdf326f5da49fb2eb68" resname="The recovery time is an estimate by your Garmin device of how many hours you need until you are ready for the next hard training. Easy training is possible before.">
+        <source>The recovery time is an estimate by your Garmin device of how many hours you need until you are ready for the next hard training. Easy training is possible before.</source>
+        <target state="needs-review-translation">Die Erholungszeit ist eine Schätzung deines Garmin-Geräts, wie viele Stunden du bis zum nächsten harten Training brauchst. Lockeres Training ist schon vorher möglich.</target>
+      </trans-unit>
+      <trans-unit id="44317042b2c6b4cf0d5dc7f446635eb2d3b9102a" resname="The estimate is based on your heart rate and your VO2max, so it becomes more accurate after some activities. It is a hint and does not replace your own feeling.">
+        <source>The estimate is based on your heart rate and your VO2max, so it becomes more accurate after some activities. It is a hint and does not replace your own feeling.</source>
+        <target state="needs-review-translation">Die Schätzung beruht auf deiner Herzfrequenz und deiner VO2max, sie wird also nach einigen Aktivitäten genauer. Sie ist ein Hinweis und ersetzt nicht dein eigenes Gefühl.</target>
+      </trans-unit>
+      <trans-unit id="3456ffa8feb6136cc6b791767392bdf7c37fb230" resname="The sweat loss is an estimate by your Garmin device of how much fluid you have lost during an activity, in milliliters. It is calculated from values such as the effort, the heart rate, your weight and the temperature. The sweat itself is not measured.">
+        <source>The sweat loss is an estimate by your Garmin device of how much fluid you have lost during an activity, in milliliters. It is calculated from values such as the effort, the heart rate, your weight and the temperature. The sweat itself is not measured.</source>
+        <target state="needs-review-translation">Der Schweißverlust ist eine Schätzung deines Garmin-Geräts, wie viel Flüssigkeit du während einer Aktivität verloren hast, in Millilitern. Er wird aus Werten wie der Anstrengung, der Herzfrequenz, deinem Gewicht und der Temperatur berechnet. Der Schweiß selbst wird nicht gemessen.</target>
+      </trans-unit>
+      <trans-unit id="cbff9e13d62752a50d432cc0120d2e30b7f582ca" resname="You can check it with a scale: weigh yourself before and after the activity. The difference plus the amount you drank is your approximate sweat loss, where 1 kg is about 1 liter.">
+        <source>You can check it with a scale: weigh yourself before and after the activity. The difference plus the amount you drank is your approximate sweat loss, where 1 kg is about 1 liter.</source>
+        <target state="needs-review-translation">Du kannst ihn mit einer Waage prüfen: Wiege dich vor und nach der Aktivität. Die Differenz plus die getrunkene Menge ist ungefähr dein Schweißverlust, wobei 1 kg etwa 1 Liter entspricht.</target>
+      </trans-unit>
+      <trans-unit id="d1d350565bbd5b3178e7cef37f57b79b6d2b03cd" resname="The energy is the number of kilocalories or kilojoules your body has used during an activity. Runalyze takes the value from the file of your device.">
+        <source>The energy is the number of kilocalories or kilojoules your body has used during an activity. Runalyze takes the value from the file of your device.</source>
+        <target state="needs-review-translation">Die Energie ist die Anzahl der Kilokalorien oder Kilojoule, die dein Körper während einer Aktivität verbraucht hat. Runalyze übernimmt den Wert aus der Datei deines Geräts.</target>
+      </trans-unit>
+      <trans-unit id="52d021e6b1409b5badb86a68baad7f34e05ab162" resname="If it is missing, Runalyze estimates it from the heart rate, the duration, your gender, age and weight and marks it as estimated.">
+        <source>If it is missing, Runalyze estimates it from the heart rate, the duration, your gender, age and weight and marks it as estimated.</source>
+        <target state="needs-review-translation">Fehlt er, schätzt Runalyze ihn aus der Herzfrequenz, der Dauer, deinem Geschlecht, Alter und Gewicht und kennzeichnet ihn als geschätzt.</target>
+      </trans-unit>
+      <trans-unit id="76e8e5671bfc5b747265b2cf8ac0273e49b37506" resname="Energy at rest">
+        <source>Energy at rest</source>
+        <target state="needs-review-translation">Energie in Ruhe</target>
+      </trans-unit>
+      <trans-unit id="c2094f4c9be4e952d86095948beb248ffba51f92" resname="Some Garmin devices also store the energy at rest. This is the part your body would have used in the same time without the activity, for example for breathing and keeping warm.">
+        <source>Some Garmin devices also store the energy at rest. This is the part your body would have used in the same time without the activity, for example for breathing and keeping warm.</source>
+        <target state="needs-review-translation">Manche Garmin-Geräte speichern außerdem die Energie in Ruhe. Das ist der Teil, den dein Körper in derselben Zeit auch ohne die Aktivität verbraucht hätte, zum Beispiel für das Atmen und die Körperwärme.</target>
+      </trans-unit>
+      <trans-unit id="85885f11c2affd6676174544ffcbeb5646d3c3ee" resname="Detection of activity types">
+        <source>Detection of activity types</source>
+        <target state="needs-review-translation">Erkennung von Trainingstypen</target>
+      </trans-unit>
+      <trans-unit id="c00a995b2b441eef707bd5d4390a903dfce321d6" resname="When importing a file, Runalyze detects some activity types. Your sport needs an activity type with the abbreviation for this.">
+        <source>When importing a file, Runalyze detects some activity types. Your sport needs an activity type with the abbreviation for this.</source>
+        <target state="needs-review-translation">Beim Import einer Datei erkennt Runalyze einige Trainingstypen. Deine Sportart braucht dafür einen Trainingstyp mit dem Kürzel.</target>
+      </trans-unit>
+      <trans-unit id="820e8a12b60d4c5e907b1fe5ed98bb011c43ebbe" resname="Detected by">
+        <source>Detected by</source>
+        <target state="needs-review-translation">Erkannt an</target>
+      </trans-unit>
+      <trans-unit id="c048fe36129b0ce077029d54622a483e6d71e27d" resname="At least 3 laps with the same distance or duration and equal recovery laps in between">
+        <source>At least 3 laps with the same distance or duration and equal recovery laps in between</source>
+        <target state="needs-review-translation">Mindestens 3 Runden mit gleicher Distanz oder Dauer und gleichen Erholungsrunden dazwischen</target>
+      </trans-unit>
+      <trans-unit id="f7056886f224de71fc3c1f6961fb3b85afb6f050" resname="Self-evaluation: effort 10, feeling 1">
+        <source>Self-evaluation: effort 10, feeling 1</source>
+        <target state="needs-review-translation">Selbsteinschätzung: Anstrengung 10, Gefühl 1</target>
+      </trans-unit>
+      <trans-unit id="a48015545583ecf64b6f34a0620a0248fdd5bcbf" resname="Base endurance">
+        <source>Base endurance</source>
+        <target state="needs-review-translation">Grundlagenausdauer</target>
+      </trans-unit>
+      <trans-unit id="90f14dbe1f371b3d25328088866eacf99d3fd40e" resname="Self-evaluation: effort 1, feeling 4">
+        <source>Self-evaluation: effort 1, feeling 4</source>
+        <target state="needs-review-translation">Selbsteinschätzung: Anstrengung 1, Gefühl 4</target>
+      </trans-unit>
+      <trans-unit id="77af01c9a58a457b60bcf4425c7f8f413ab979f6" resname="Self-evaluation: effort 1, feeling 5">
+        <source>Self-evaluation: effort 1, feeling 5</source>
+        <target state="needs-review-translation">Selbsteinschätzung: Anstrengung 1, Gefühl 5</target>
+      </trans-unit>
+      <trans-unit id="109239e11342b2733e75581a3f472de43372b397" resname="The file contains a PacePro plan by Garmin">
+        <source>The file contains a PacePro plan by Garmin</source>
+        <target state="needs-review-translation">Die Datei enthält einen PacePro-Plan von Garmin</target>
+      </trans-unit>
+      <trans-unit id="78c7753c5a2270b08aece74f7c6e93c752af2809" resname="If none of them applies, the name of the workout in the file selects the activity type with the same name.">
+        <source>If none of them applies, the name of the workout in the file selects the activity type with the same name.</source>
+        <target state="needs-review-translation">Trifft nichts davon zu, wählt der Name des Workouts in der Datei den Trainingstyp mit demselben Namen.</target>
       </trans-unit>
     </body>
   </file>

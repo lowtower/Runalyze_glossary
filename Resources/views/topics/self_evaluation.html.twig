@@ -1,52 +1,53 @@
 {% extends "@Glossary/_base.html.twig" %}
 
-{% import '@Glossary/_macro/references.html.twig' as ref %}
+{% import '@Glossary/_macro/see_also.html.twig' as see %}
 
 {% block glossaryHeadline %}
-    Selbsteinschätzung
+    {% trans %}Self-evaluation{% endtrans %}
 {% endblock %}
 
 {% block glossaryContent %}
     <p class="text">
-        Mithilfe der Selbsteinschätzung können Sie eine bessere Gesamtaufzeichnung der einzelnen Aktivitäten erhalten, indem Sie die empfundene Anstrengung bewerten und wie gut Sie sich währenddessen fühlten.
+        {% trans %}After an activity you can rate on your watch how hard it was and how you felt. This adds something to your training log that no sensor can measure.{% endtrans %}
     </p>
+
+    <h2>{% trans %}Perceived effort{% endtrans %}</h2>
+    <p class="text">
+        {% trans %}How hard was the training for you? The scale goes from 1 to 10:{% endtrans %}
+    </p>
+
+    <ol>
+        <li>{% trans %}Very light{% endtrans %}</li>
+        <li>{% trans %}Light{% endtrans %}</li>
+        <li>{% trans %}Moderate{% endtrans %}</li>
+        <li>{% trans %}Somewhat hard{% endtrans %}</li>
+        <li>{% trans %}Hard{% endtrans %}</li>
+        <li>{% trans %}Hard{% endtrans %}</li>
+        <li>{% trans %}Very hard{% endtrans %}</li>
+        <li>{% trans %}Very hard{% endtrans %}</li>
+        <li>{% trans %}Extremely hard{% endtrans %}</li>
+        <li>{% trans %}Maximum{% endtrans %}</li>
+    </ol>
 
     <p class="text">
-        <u>Einschätzung Ihres Empfindens</u>
-        <br/>
-        Alle haben gute und schlechte Trainingstage, und Sie werden sich nicht bei jeder Aktivität optimal fühlen. Mit der Funktion 'Wie haben Sie sich gefühlt?' können Sie dieses Empfinden für jede Aktivität aufzeichnen und Ihrer Trainingsaufzeichnung weitere historische Einblicke hinzufügen.
+        {% trans %}Runalyze uses this value as the RPE of the activity, unless it has detected the activity type from it.{% endtrans %}
     </p>
 
+    <h2>{% trans %}Feeling{% endtrans %}</h2>
     <p class="text">
-        <u>Empfundene bzw. schwere der Anstrengung</u>
-        <br/>
-        Wie hart haben Sie trainiert?
-
-        Mithilfe der empfundenen Anstrengung können Sie auf einer Skala von 1 bis 10 messen, wie hart Ihrer Meinung nach Ihre Anstrengung für eine bestimmte Aktivität war. Die Skala reicht von 'Sehr leicht' bis 'Maximum'.
-
-        Im Folgenden ist die Skala für die empfundene Anstrengung aufgeführt:
-        <ol>
-        <li>Sehr leicht</li>
-        <li>Leicht</li>
-        <li>Mäßig</li>
-        <li>Etwas schwer</li>
-        <li>Schwer</li>
-        <li>Schwer</li>
-        <li>Sehr schwer</li>
-        <li>Sehr schwer</li>
-        <li>Äußerst schwer</li>
-        <li>Maximum</li>
-        </ol>
+        {% trans %}Everyone has good and bad days. If you note how you felt, you can find patterns later, for example why you were strong on one day and weak on the next, and plan your training accordingly.{% endtrans %}
     </p>
 
-    <p class="text">
-        <u>Einblicke in die Leistung / Gefühl</u>
-        <br/>
-        Beim Ansehen der Trainingsaufzeichnung fragen Sie sich vielleicht, warum Ihre Leistung an einem bestimmten Tag stark war, am folgenden Tag jedoch schwach. Wenn Sie aufzeichnen, wie Sie sich fühlen, können Sie Muster erkennen und dadurch zukünftig intelligenter trainieren.
-        <br/>
-        Wie haben Sie sich gefühlt?
-        <br/>
-        Jede Aktivität kann auf einer 5-stufigen Skala von 1='Sehr schwach'&#x1F61E; über &#x1F626; &#x1F610; &#x1F642; bis 5='Sehr stark'&#x1F600; eingestuft werden.
-    </p>
+    <ol>
+        <li>😞 {% trans %}Very weak{% endtrans %}</li>
+        <li>😦 {% trans %}Weak{% endtrans %}</li>
+        <li>😐 {% trans %}Normal{% endtrans %}</li>
+        <li>🙂 {% trans %}Strong{% endtrans %}</li>
+        <li>😀 {% trans %}Very strong{% endtrans %}</li>
+    </ol>
 
+    {{ see.seeAlsoHead() }}
+    {{ see.seeAlsoLink(path('glossary-rpe'), 'RPE') }}
+    {{ see.seeAlsoLink(path('glossary-activity-type-detection'), 'Detection of activity types'|trans) }}
+    {{ see.seeAlsoFoot() }}
 {% endblock %}
