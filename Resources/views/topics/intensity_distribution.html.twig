@@ -43,6 +43,45 @@
         {% trans %}You enter the thresholds in the settings of each sport. Runalyze Next adds up the recorded time at each heart rate, so that new thresholds also apply to older activities. The heart rate follows the effort with a delay. Therefore short intervals count less than they feel.{% endtrans %}
     </p>
 
+    <h2>{% trans %}Starting values for the thresholds{% endtrans %}</h2>
+    <p class="text">
+        {% trans %}The best source for your thresholds is a performance test. Without one, Runalyze Next suggests two shares of your maximal heart rate as a rule of thumb:{% endtrans %}
+    </p>
+
+    <table class="gloss">
+        <thead>
+            <tr>
+                <th>{% trans %}Sport{% endtrans %}</th>
+                <th>{% trans %}First threshold{% endtrans %}</th>
+                <th>{% trans %}Second threshold{% endtrans %}</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>{% trans %}Running{% endtrans %}</td>
+                <td>82 %</td>
+                <td>93 %</td>
+            </tr>
+            <tr>
+                <td>{% trans %}Cycling{% endtrans %}</td>
+                <td>73 %</td>
+                <td>89 %</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <p class="text">
+        {% trans %}The values for running are rounded averages of two studies with more than 2,600 persons. In one of them, the first threshold was at 84 percent for men and 86 percent for women, and the second one at 93 and 94 percent. In the other one, the values were lower for persons with a low fitness level.{% endtrans %}
+    </p>
+
+    <p class="text">
+        {% trans %}The heart rate is lower in cycling than in running. Runalyze Next knows only one maximal heart rate, which usually comes from running. Therefore the values for cycling are converted: with the same triathletes, the thresholds on the bike were at 136 and 163 bpm and the maximal heart rate in running was 183 bpm.{% endtrans %}
+    </p>
+
+    <p class="text">
+        {% trans %}The thresholds of a single person can differ from these values by 5 percentage points or more. Sex and fitness change them only by a few percentage points, and a study with runners found no significant difference between an average age of 38 and 58 years. There are no starting values for other sports, because we found no suitable studies.{% endtrans %}
+    </p>
+
     <h2>{% trans %}Polarization index{% endtrans %}</h2>
     <p class="text">
         {% trans %}The polarization index shows whether your training is polarized: a lot of easy training, some hard training and only little in between.{% endtrans %}
@@ -67,5 +106,10 @@
 
     {{ ref.referencesHead() }}
     {{ ref.singleReferenceLink("https://pmc.ncbi.nlm.nih.gov/articles/PMC6582670", "Treff, G. et al.: The Polarization-Index: A Simple Calculation to Distinguish Polarized From Non-polarized Training Intensity Distributions, Front Physiol 10, 2019") }}
+    {{ ref.singleReferenceLink("https://pmc.ncbi.nlm.nih.gov/articles/PMC12845794", "Esteve-Lanao, J. et al.: Towards Accurate Reference Values for Heart Rate and Speed Zones by Aerobic Fitness and Sex in Long-Distance Runners, Sports 14(1), 2026") }}
+    {{ ref.singleReferenceLink("https://pmc.ncbi.nlm.nih.gov/articles/PMC11829848", "Benítez-Muñoz, J. A. et al.: Differences in the ventilatory thresholds in treadmill according to training status in 971 males and 301 females: a cross-sectional study, Eur J Appl Physiol 125, 2025") }}
+    {{ ref.singleReferenceLink("https://burjcdigital.urjc.es/items/3aa80c16-a665-44f6-b956-f260f749a688", "Benítez-Muñoz, J. A. et al.: Ventilatory Thresholds Differences According to Aerobic Fitness Level in 1450 Males and 241 Females on Cycle-Ergometer, Eur J Sport Sci 25(7), 2025") }}
+    {{ ref.singleReferenceLink("https://pmc.ncbi.nlm.nih.gov/articles/PMC8955092", "Price, S. et al.: Differences between Treadmill and Cycle Ergometer Cardiopulmonary Exercise Testing Results in Triathletes and Their Association with Body Composition and Body Mass Index, Int J Environ Res Public Health 19(6), 2022") }}
+    {{ ref.singleReferenceLink("https://pmc.ncbi.nlm.nih.gov/articles/PMC10214322", "Seffrin, A. et al.: Impact of aging on maximal oxygen uptake adjusted for lower limb lean mass, total body mass, and absolute values in runners, GeroScience 46, 2023") }}
     {{ ref.referencesFoot() }}
 {% endblock %}
