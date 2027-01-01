@@ -582,9 +582,9 @@
         <source>It is named after the astrophysicist Arthur Eddington, who used it for his bike rides and reached 84 miles in his lifetime. The number rewards consistency: every further step needs longer distances, and days below the new number no longer count.</source>
         <target state="needs-review-translation">Sie ist nach dem Astrophysiker Arthur Eddington benannt, der sie für seine Radtouren nutzte und im Laufe seines Lebens 84 Meilen erreichte. Die Zahl belohnt Beständigkeit: Jeder weitere Schritt braucht längere Strecken, und Tage unterhalb der neuen Zahl zählen nicht mehr mit.</target>
       </trans-unit>
-      <trans-unit id="be76fe1023abe1b924b1e5aa3ea65830c3969730" resname="Runalyze adds up all activities of a sport on one day. In the same way it calculates the numbers for the duration in minutes, the elevation in meters (or feet) and the TRIMP. The numbers for kilometers and miles cannot be converted into each other.">
-        <source>Runalyze adds up all activities of a sport on one day. In the same way it calculates the numbers for the duration in minutes, the elevation in meters (or feet) and the TRIMP. The numbers for kilometers and miles cannot be converted into each other.</source>
-        <target state="needs-review-translation">Runalyze zählt alle Aktivitäten einer Sportart an einem Tag zusammen. Auf dieselbe Weise berechnet es die Zahlen für die Dauer in Minuten, den Anstieg in Metern (oder Fuß) und den TRIMP. Die Zahlen für Kilometer und Meilen lassen sich nicht ineinander umrechnen.</target>
+      <trans-unit id="842d155639418005dd49ce0bb5b0f4b863ef7c93" resname="Runalyze Next adds up all activities of a sport on one day. In the same way it calculates the numbers for the duration in minutes, the elevation in meters (or feet) and the TRIMP. The numbers for kilometers and miles cannot be converted into each other.">
+        <source>Runalyze Next adds up all activities of a sport on one day. In the same way it calculates the numbers for the duration in minutes, the elevation in meters (or feet) and the TRIMP. The numbers for kilometers and miles cannot be converted into each other.</source>
+        <target state="needs-review-translation">Runalyze Next zählt alle Aktivitäten einer Sportart an einem Tag zusammen. Auf dieselbe Weise berechnet es die Zahlen für die Dauer in Minuten, den Anstieg in Metern (oder Fuß) und den TRIMP. Die Zahlen für Kilometer und Meilen lassen sich nicht ineinander umrechnen.</target>
       </trans-unit>
       <trans-unit id="aee1f8336219dd25962ff2a12863886e1ce9719c" resname="Best efforts">
         <source>Best efforts</source>
@@ -614,9 +614,9 @@
         <source>Distance = D' + critical speed × time</source>
         <target state="needs-review-translation">Strecke = D' + Critical Speed × Zeit</target>
       </trans-unit>
-      <trans-unit id="fb827a79139dafcecbf5ba48db399410aafcae30" resname="Runalyze calculates it as the slope of the line through your best times over 400 m, 800 m and 5 km. These three distances predicted the marathon time best in a study with the training data of 25,000 recreational runners, who ran the marathon at about 85 % of their critical speed on average. As in the study, the times are converted to a flat course.">
-        <source>Runalyze calculates it as the slope of the line through your best times over 400 m, 800 m and 5 km. These three distances predicted the marathon time best in a study with the training data of 25,000 recreational runners, who ran the marathon at about 85 % of their critical speed on average. As in the study, the times are converted to a flat course.</source>
-        <target state="needs-review-translation">Runalyze berechnet sie als Steigung der Geraden durch deine Bestzeiten über 400 m, 800 m und 5 km. Diese drei Distanzen sagten in einer Studie mit den Trainingsdaten von 25.000 Freizeitläufern die Marathonzeit am besten voraus. Im Mittel liefen sie den Marathon mit etwa 85 % ihrer Critical Speed. Wie in der Studie werden die Zeiten auf eine flache Strecke umgerechnet.</target>
+      <trans-unit id="69ca29b291d9ba5c7b18b6532bacc5d7402fc118" resname="Runalyze Next calculates it as the slope of the line through your best times over 400 m, 800 m and 5 km. These three distances predicted the marathon time best in a study with the training data of 25,000 recreational runners, who ran the marathon at about 85 % of their critical speed on average. As in the study, the times are converted to a flat course.">
+        <source>Runalyze Next calculates it as the slope of the line through your best times over 400 m, 800 m and 5 km. These three distances predicted the marathon time best in a study with the training data of 25,000 recreational runners, who ran the marathon at about 85 % of their critical speed on average. As in the study, the times are converted to a flat course.</source>
+        <target state="needs-review-translation">Runalyze Next berechnet sie als Steigung der Geraden durch deine Bestzeiten über 400 m, 800 m und 5 km. Diese drei Distanzen sagten in einer Studie mit den Trainingsdaten von 25.000 Freizeitläufern die Marathonzeit am besten voraus. Im Mittel liefen sie den Marathon mit etwa 85 % ihrer Critical Speed. Wie in der Studie werden die Zeiten auf eine flache Strecke umgerechnet.</target>
       </trans-unit>
       <trans-unit id="e021219803576de0a87c19ffdf6ad74810e9f62c" resname="The value shows a trend and not a measured threshold, because it is only right if you ran all three distances at your limit. Without fast sections over 400 m and 800 m it is close to your pace over 5 km. A few fast intervals make it more meaningful.">
         <source>The value shows a trend and not a measured threshold, because it is only right if you ran all three distances at your limit. Without fast sections over 400 m and 800 m it is close to your pace over 5 km. A few fast intervals make it more meaningful.</source>
@@ -630,9 +630,9 @@
         <source>The grade adjusted pace is the pace on a flat course that would be as strenuous as your pace uphill or downhill. So it is faster than your real pace uphill and slower downhill, and runs on hilly and flat courses can be compared.</source>
         <target state="needs-review-translation">Das steigungsbereinigte Tempo ist das Tempo auf einer flachen Strecke, das so anstrengend wäre wie dein Tempo bergauf oder bergab. Bergauf ist es also schneller als dein echtes Tempo und bergab langsamer. So lassen sich Läufe auf hügeligen und flachen Strecken vergleichen.</target>
       </trans-unit>
-      <trans-unit id="43cd779b9699fb741f9983e3415a4f05c6dfbe15" resname="Runalyze uses the energy cost C of running that Minetti et al. measured for the gradient i between -0.45 and 0.45:">
-        <source>Runalyze uses the energy cost C of running that Minetti et al. measured for the gradient i between -0.45 and 0.45:</source>
-        <target state="needs-review-translation">Runalyze nutzt die Energiekosten C des Laufens, die Minetti et al. für die Steigung i zwischen -0,45 und 0,45 gemessen haben:</target>
+      <trans-unit id="e95c4e809fefc79d373fb248351af1070ea2f2d1" resname="Runalyze Next uses the energy cost C of running that Minetti et al. measured for the gradient i between -0.45 and 0.45:">
+        <source>Runalyze Next uses the energy cost C of running that Minetti et al. measured for the gradient i between -0.45 and 0.45:</source>
+        <target state="needs-review-translation">Runalyze Next nutzt die Energiekosten C des Laufens, die Minetti et al. für die Steigung i zwischen -0,45 und 0,45 gemessen haben:</target>
       </trans-unit>
       <trans-unit id="b824801eaa00a947cb30fc31c37eaef461b2ef9c" resname="GAP = pace × (3.6 / C(i))">
         <source>GAP = pace × (3.6 / C(i))</source>
@@ -674,9 +674,9 @@
         <source>Run/walk detection</source>
         <target state="needs-review-translation">Laufen-/Gehen-Erkennung</target>
       </trans-unit>
-      <trans-unit id="919b2edbe799b9a8cde0b726b7104760d4323efe" resname="Garmin devices use your cadence and pace during an activity to detect whether you are running, walking or standing. Runalyze shows the time of each of them.">
-        <source>Garmin devices use your cadence and pace during an activity to detect whether you are running, walking or standing. Runalyze shows the time of each of them.</source>
-        <target state="needs-review-translation">Garmin-Geräte nutzen deine Schrittfrequenz und dein Tempo während einer Aktivität, um zu erkennen, ob du läufst, gehst oder stehst. Runalyze zeigt die jeweilige Zeit an.</target>
+      <trans-unit id="6b3df820a3b4fc6732dd9f243e8087f50d978cb8" resname="Garmin devices use your cadence and pace during an activity to detect whether you are running, walking or standing. Runalyze Next shows the time of each of them.">
+        <source>Garmin devices use your cadence and pace during an activity to detect whether you are running, walking or standing. Runalyze Next shows the time of each of them.</source>
+        <target state="needs-review-translation">Garmin-Geräte nutzen deine Schrittfrequenz und dein Tempo während einer Aktivität, um zu erkennen, ob du läufst, gehst oder stehst. Runalyze Next zeigt die jeweilige Zeit an.</target>
       </trans-unit>
       <trans-unit id="d2cdb156a1484ea80e0369b7b428b72fe523056d" resname="So far, Garmin supports this for running activities only.">
         <source>So far, Garmin supports this for running activities only.</source>
@@ -710,9 +710,9 @@
         <source>Maximum</source>
         <target state="needs-review-translation">Maximum</target>
       </trans-unit>
-      <trans-unit id="a6c41a032277fcfb75bc18749d63c9d5744b6f30" resname="Runalyze uses this value as the RPE of the activity, unless it has detected the activity type from it.">
-        <source>Runalyze uses this value as the RPE of the activity, unless it has detected the activity type from it.</source>
-        <target state="needs-review-translation">Runalyze verwendet diesen Wert als RPE der Aktivität, außer wenn es daran den Trainingstyp erkannt hat.</target>
+      <trans-unit id="ae6badf89b417662d2f85a9a3db9f14dbbbebafb" resname="Runalyze Next uses this value as the RPE of the activity, unless it has detected the activity type from it.">
+        <source>Runalyze Next uses this value as the RPE of the activity, unless it has detected the activity type from it.</source>
+        <target state="needs-review-translation">Runalyze Next verwendet diesen Wert als RPE der Aktivität, außer wenn es daran den Trainingstyp erkannt hat.</target>
       </trans-unit>
       <trans-unit id="0104d2551252dca5b0e3a48e8626272209e5e6e7" resname="Everyone has good and bad days. If you note how you felt, you can find patterns later, for example why you were strong on one day and weak on the next, and plan your training accordingly.">
         <source>Everyone has good and bad days. If you note how you felt, you can find patterns later, for example why you were strong on one day and weak on the next, and plan your training accordingly.</source>
@@ -874,9 +874,9 @@
         <source>The rate of perceived exertion (RPE) measures how hard an activity feels to you. It is often used in studies, with the scales by Gunnar Borg.</source>
         <target state="needs-review-translation">Die empfundene Anstrengung (RPE) misst, wie anstrengend sich eine Aktivität für dich anfühlt. Sie wird häufig in Studien verwendet, mit den Skalen von Gunnar Borg.</target>
       </trans-unit>
-      <trans-unit id="66f20b32b90d9f2e8612079d68e143bda52a4787" resname="Runalyze uses the scale CR10 with values from 1 to 10.">
-        <source>Runalyze uses the scale CR10 with values from 1 to 10.</source>
-        <target state="needs-review-translation">Runalyze verwendet die Skala CR10 mit Werten von 1 bis 10.</target>
+      <trans-unit id="a2ad36dfdca62df6e0d7c8decf992e76272ee8aa" resname="Runalyze Next uses the scale CR10 with values from 1 to 10.">
+        <source>Runalyze Next uses the scale CR10 with values from 1 to 10.</source>
+        <target state="needs-review-translation">Runalyze Next verwendet die Skala CR10 mit Werten von 1 bis 10.</target>
       </trans-unit>
       <trans-unit id="6320126558d4fbf72ebc329d3891f87d93d2f267" resname="RPE scale CR10">
         <source>RPE scale CR10</source>
@@ -1014,9 +1014,9 @@
         <source>The lactate threshold is the intensity above which lactate builds up in your blood faster than your body can remove it. Above it you tire quickly, below it you can keep up the effort for a long time. Regular training moves it to a faster pace.</source>
         <target state="needs-review-translation">Die Laktatschwelle ist die Intensität, ab der sich Laktat schneller in deinem Blut ansammelt, als dein Körper es abbauen kann. Darüber ermüdest du schnell, darunter kannst du die Belastung lange durchhalten. Regelmäßiges Training verschiebt sie zu einem schnelleren Tempo.</target>
       </trans-unit>
-      <trans-unit id="fba208e2923e34b6b739b9adafaec3d844f4d87c" resname="Runalyze shows the heart rate and the pace at the threshold that your Garmin device has newly estimated during an activity. They are estimates without a blood sample. There are also several definitions of the threshold, so values from a lab can differ.">
-        <source>Runalyze shows the heart rate and the pace at the threshold that your Garmin device has newly estimated during an activity. They are estimates without a blood sample. There are also several definitions of the threshold, so values from a lab can differ.</source>
-        <target state="needs-review-translation">Runalyze zeigt die Herzfrequenz und das Tempo an der Schwelle, die dein Garmin-Gerät während einer Aktivität neu geschätzt hat. Es sind Schätzungen ohne Blutprobe. Außerdem gibt es mehrere Definitionen der Schwelle, sodass Werte aus dem Labor abweichen können.</target>
+      <trans-unit id="9b75cd4bbb39f8ac88ae389d465fb3797e10c343" resname="Runalyze Next shows the heart rate and the pace at the threshold that your Garmin device has newly estimated during an activity. They are estimates without a blood sample. There are also several definitions of the threshold, so values from a lab can differ.">
+        <source>Runalyze Next shows the heart rate and the pace at the threshold that your Garmin device has newly estimated during an activity. They are estimates without a blood sample. There are also several definitions of the threshold, so values from a lab can differ.</source>
+        <target state="needs-review-translation">Runalyze Next zeigt die Herzfrequenz und das Tempo an der Schwelle, die dein Garmin-Gerät während einer Aktivität neu geschätzt hat. Es sind Schätzungen ohne Blutprobe. Außerdem gibt es mehrere Definitionen der Schwelle, sodass Werte aus dem Labor abweichen können.</target>
       </trans-unit>
       <trans-unit id="1b2cec1112adcde802661bdf326f5da49fb2eb68" resname="The recovery time is an estimate by your Garmin device of how many hours you need until you are ready for the next hard training. Easy training is possible before.">
         <source>The recovery time is an estimate by your Garmin device of how many hours you need until you are ready for the next hard training. Easy training is possible before.</source>
@@ -1034,13 +1034,13 @@
         <source>You can check it with a scale: weigh yourself before and after the activity. The difference plus the amount you drank is your approximate sweat loss, where 1 kg is about 1 liter.</source>
         <target state="needs-review-translation">Du kannst ihn mit einer Waage prüfen: Wiege dich vor und nach der Aktivität. Die Differenz plus die getrunkene Menge ist ungefähr dein Schweißverlust, wobei 1 kg etwa 1 Liter entspricht.</target>
       </trans-unit>
-      <trans-unit id="d1d350565bbd5b3178e7cef37f57b79b6d2b03cd" resname="The energy is the number of kilocalories or kilojoules your body has used during an activity. Runalyze takes the value from the file of your device.">
-        <source>The energy is the number of kilocalories or kilojoules your body has used during an activity. Runalyze takes the value from the file of your device.</source>
-        <target state="needs-review-translation">Die Energie ist die Anzahl der Kilokalorien oder Kilojoule, die dein Körper während einer Aktivität verbraucht hat. Runalyze übernimmt den Wert aus der Datei deines Geräts.</target>
+      <trans-unit id="de09b651f71dbac0072d61804098e361f5e728a7" resname="The energy is the number of kilocalories or kilojoules your body has used during an activity. Runalyze Next takes the value from the file of your device.">
+        <source>The energy is the number of kilocalories or kilojoules your body has used during an activity. Runalyze Next takes the value from the file of your device.</source>
+        <target state="needs-review-translation">Die Energie ist die Anzahl der Kilokalorien oder Kilojoule, die dein Körper während einer Aktivität verbraucht hat. Runalyze Next übernimmt den Wert aus der Datei deines Geräts.</target>
       </trans-unit>
-      <trans-unit id="52d021e6b1409b5badb86a68baad7f34e05ab162" resname="If it is missing, Runalyze estimates it from the heart rate, the duration, your gender, age and weight and marks it as estimated.">
-        <source>If it is missing, Runalyze estimates it from the heart rate, the duration, your gender, age and weight and marks it as estimated.</source>
-        <target state="needs-review-translation">Fehlt er, schätzt Runalyze ihn aus der Herzfrequenz, der Dauer, deinem Geschlecht, Alter und Gewicht und kennzeichnet ihn als geschätzt.</target>
+      <trans-unit id="98a13973d9d2f16fe39697262fd79d78569638ff" resname="If it is missing, Runalyze Next estimates it from the heart rate, the duration, your gender, age and weight and marks it as estimated.">
+        <source>If it is missing, Runalyze Next estimates it from the heart rate, the duration, your gender, age and weight and marks it as estimated.</source>
+        <target state="needs-review-translation">Fehlt er, schätzt Runalyze Next ihn aus der Herzfrequenz, der Dauer, deinem Geschlecht, Alter und Gewicht und kennzeichnet ihn als geschätzt.</target>
       </trans-unit>
       <trans-unit id="76e8e5671bfc5b747265b2cf8ac0273e49b37506" resname="Energy at rest">
         <source>Energy at rest</source>
@@ -1054,9 +1054,9 @@
         <source>Detection of activity types</source>
         <target state="needs-review-translation">Erkennung von Trainingstypen</target>
       </trans-unit>
-      <trans-unit id="c00a995b2b441eef707bd5d4390a903dfce321d6" resname="When importing a file, Runalyze detects some activity types. Your sport needs an activity type with the abbreviation for this.">
-        <source>When importing a file, Runalyze detects some activity types. Your sport needs an activity type with the abbreviation for this.</source>
-        <target state="needs-review-translation">Beim Import einer Datei erkennt Runalyze einige Trainingstypen. Deine Sportart braucht dafür einen Trainingstyp mit dem Kürzel.</target>
+      <trans-unit id="3e0a38df3c543eebdcfb24a1eb13b4dcc9b84c0b" resname="When importing a file, Runalyze Next detects some activity types. Your sport needs an activity type with the abbreviation for this.">
+        <source>When importing a file, Runalyze Next detects some activity types. Your sport needs an activity type with the abbreviation for this.</source>
+        <target state="needs-review-translation">Beim Import einer Datei erkennt Runalyze Next einige Trainingstypen. Deine Sportart braucht dafür einen Trainingstyp mit dem Kürzel.</target>
       </trans-unit>
       <trans-unit id="820e8a12b60d4c5e907b1fe5ed98bb011c43ebbe" resname="Detected by">
         <source>Detected by</source>
@@ -1122,9 +1122,9 @@
         <source>hard</source>
         <target state="needs-review-translation">hart</target>
       </trans-unit>
-      <trans-unit id="7c5b787fc4eab0ac7f12d23b22c56902c84b61c3" resname="You enter the thresholds in the settings of each sport. Runalyze adds up the recorded time at each heart rate, so that new thresholds also apply to older activities. The heart rate follows the effort with a delay. Therefore short intervals count less than they feel.">
-        <source>You enter the thresholds in the settings of each sport. Runalyze adds up the recorded time at each heart rate, so that new thresholds also apply to older activities. The heart rate follows the effort with a delay. Therefore short intervals count less than they feel.</source>
-        <target state="needs-review-translation">Die Schwellen trägst du in den Einstellungen der jeweiligen Sportart ein. Runalyze summiert die aufgezeichnete Zeit bei jeder Herzfrequenz, sodass neue Schwellen auch für ältere Aktivitäten gelten. Die Herzfrequenz folgt der Anstrengung mit Verzögerung. Deshalb zählen kurze Intervalle weniger, als sie sich anfühlen.</target>
+      <trans-unit id="46056231d39051fee4b0b69190395e875c81e8ab" resname="You enter the thresholds in the settings of each sport. Runalyze Next adds up the recorded time at each heart rate, so that new thresholds also apply to older activities. The heart rate follows the effort with a delay. Therefore short intervals count less than they feel.">
+        <source>You enter the thresholds in the settings of each sport. Runalyze Next adds up the recorded time at each heart rate, so that new thresholds also apply to older activities. The heart rate follows the effort with a delay. Therefore short intervals count less than they feel.</source>
+        <target state="needs-review-translation">Die Schwellen trägst du in den Einstellungen der jeweiligen Sportart ein. Runalyze Next summiert die aufgezeichnete Zeit bei jeder Herzfrequenz, sodass neue Schwellen auch für ältere Aktivitäten gelten. Die Herzfrequenz folgt der Anstrengung mit Verzögerung. Deshalb zählen kurze Intervalle weniger, als sie sich anfühlen.</target>
       </trans-unit>
       <trans-unit id="6c6d30c200b9cd9a207d8e4957fd5d8555bc83f6" resname="Polarization index">
         <source>Polarization index</source>
@@ -1154,9 +1154,9 @@
         <source>The aerobic decoupling shows how well you keep up your pace or power at the same heart rate. If your heart rate rises during a long activity although you do not get faster, both drift apart.</source>
         <target state="needs-review-translation">Die aerobe Entkopplung zeigt, wie gut du dein Tempo oder deine Leistung bei gleicher Herzfrequenz halten kannst. Steigt deine Herzfrequenz während einer langen Aktivität, obwohl du nicht schneller wirst, driften beide auseinander.</target>
       </trans-unit>
-      <trans-unit id="aa2d597e4f4d0c28375c823b1988ec53a89476c4" resname="Runalyze divides the activity into two halves of the same duration and compares the ratio of speed or power to heart rate:">
-        <source>Runalyze divides the activity into two halves of the same duration and compares the ratio of speed or power to heart rate:</source>
-        <target state="needs-review-translation">Runalyze teilt die Aktivität in zwei gleich lange Hälften und vergleicht das Verhältnis von Geschwindigkeit oder Leistung zu Herzfrequenz:</target>
+      <trans-unit id="5824ee91a92ad6352fa4a5112dcb52ac175587ce" resname="Runalyze Next divides the activity into two halves of the same duration and compares the ratio of speed or power to heart rate:">
+        <source>Runalyze Next divides the activity into two halves of the same duration and compares the ratio of speed or power to heart rate:</source>
+        <target state="needs-review-translation">Runalyze Next teilt die Aktivität in zwei gleich lange Hälften und vergleicht das Verhältnis von Geschwindigkeit oder Leistung zu Herzfrequenz:</target>
       </trans-unit>
       <trans-unit id="dcb983bc3ed3e6e2c729e33218043f8096dc3fea" resname="Decoupling = (ratio of the first half - ratio of the second half) / ratio of the first half">
         <source>Decoupling = (ratio of the first half - ratio of the second half) / ratio of the first half</source>
@@ -1218,17 +1218,17 @@
         <source>The first minutes are often far below zero, because the heart rate needs time to rise at the start.</source>
         <target state="needs-review-translation">Die ersten Minuten liegen oft deutlich unter null, weil die Herzfrequenz zu Beginn Zeit zum Ansteigen braucht.</target>
       </trans-unit>
-      <trans-unit id="946a24006212ba7037da90e04de12165110c3fbb" resname="The value is only meaningful for long and steady activities. Therefore Runalyze shows it from 60 minutes and only if the variability index (normalized divided by average power or speed) is at most 1.05. Heat or a fast finish still change it. For runs, Runalyze uses the grade adjusted pace, so that hills have less influence, for other sports the measured power. These limits come from coaching experience and not from research.">
-        <source>The value is only meaningful for long and steady activities. Therefore Runalyze shows it from 60 minutes and only if the variability index (normalized divided by average power or speed) is at most 1.05. Heat or a fast finish still change it. For runs, Runalyze uses the grade adjusted pace, so that hills have less influence, for other sports the measured power. These limits come from coaching experience and not from research.</source>
-        <target state="needs-review-translation">Der Wert ist nur bei langen und gleichmäßigen Aktivitäten aussagekräftig. Deshalb zeigt Runalyze ihn ab 60 Minuten und nur, wenn der Variabilitätsindex (normalisierte geteilt durch durchschnittliche Leistung oder Geschwindigkeit) höchstens 1,05 beträgt. Hitze oder ein schnelles Ende verändern ihn trotzdem. Bei Läufen nutzt Runalyze das steigungsbereinigte Tempo, damit Hügel weniger Einfluss haben, bei anderen Sportarten die gemessene Leistung. Die Grenzen stammen aus der Trainingspraxis und nicht aus der Forschung.</target>
+      <trans-unit id="12b26b8e21a4fd83b4a3fe797e473d783ccc3e81" resname="The value is only meaningful for long and steady activities. Therefore Runalyze Next shows it from 60 minutes and only if the variability index (normalized divided by average power or speed) is at most 1.05. Heat or a fast finish still change it. For runs, Runalyze Next uses the grade adjusted pace, so that hills have less influence, for other sports the measured power. These limits come from coaching experience and not from research.">
+        <source>The value is only meaningful for long and steady activities. Therefore Runalyze Next shows it from 60 minutes and only if the variability index (normalized divided by average power or speed) is at most 1.05. Heat or a fast finish still change it. For runs, Runalyze Next uses the grade adjusted pace, so that hills have less influence, for other sports the measured power. These limits come from coaching experience and not from research.</source>
+        <target state="needs-review-translation">Der Wert ist nur bei langen und gleichmäßigen Aktivitäten aussagekräftig. Deshalb zeigt Runalyze Next ihn ab 60 Minuten und nur, wenn der Variabilitätsindex (normalisierte geteilt durch durchschnittliche Leistung oder Geschwindigkeit) höchstens 1,05 beträgt. Hitze oder ein schnelles Ende verändern ihn trotzdem. Bei Läufen nutzt Runalyze Next das steigungsbereinigte Tempo, damit Hügel weniger Einfluss haben, bei anderen Sportarten die gemessene Leistung. Die Grenzen stammen aus der Trainingspraxis und nicht aus der Forschung.</target>
       </trans-unit>
       <trans-unit id="8f156603840939e537b4737d3758187958d2212d" resname="Explorer tiles">
         <source>Explorer tiles</source>
         <target state="needs-review-translation">Kacheln</target>
       </trans-unit>
-      <trans-unit id="b2c4da707e252bd590debd2dd778d775b6a02624" resname="Online maps consist of square tiles. Runalyze counts how many of them you have visited with your activities. This is a reason to explore new ways.">
-        <source>Online maps consist of square tiles. Runalyze counts how many of them you have visited with your activities. This is a reason to explore new ways.</source>
-        <target state="needs-review-translation">Onlinekarten bestehen aus quadratischen Kacheln. Runalyze zählt, wie viele davon du mit deinen Aktivitäten besucht hast. Das ist ein Anlass, neue Wege zu erkunden.</target>
+      <trans-unit id="7a054ed82caebf36137174280111fddfd101d5d5" resname="Online maps consist of square tiles. Runalyze Next counts how many of them you have visited with your activities. This is a reason to explore new ways.">
+        <source>Online maps consist of square tiles. Runalyze Next counts how many of them you have visited with your activities. This is a reason to explore new ways.</source>
+        <target state="needs-review-translation">Onlinekarten bestehen aus quadratischen Kacheln. Runalyze Next zählt, wie viele davon du mit deinen Aktivitäten besucht hast. Das ist ein Anlass, neue Wege zu erkunden.</target>
       </trans-unit>
       <trans-unit id="9f94688a8dcaa63e531ad42aaeb6c52595003084" resname="As in other apps, the tiles have the size of zoom level 14. Their sides are about 2.4 km long at the equator and about 1.6 km in Central Europe. One recorded point is enough to visit a tile.">
         <source>As in other apps, the tiles have the size of zoom level 14. Their sides are about 2.4 km long at the equator and about 1.6 km in Central Europe. One recorded point is enough to visit a tile.</source>
