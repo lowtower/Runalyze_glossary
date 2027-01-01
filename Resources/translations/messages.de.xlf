@@ -502,7 +502,7 @@
       </trans-unit>
       <trans-unit id="50172140252ee1bd80b8b278df7a400ef39494eb" resname="Very hard" approved="yes">
         <source>Very hard</source>
-        <target state="translated">sehr anstrengedn</target>
+        <target state="needs-review-translation">sehr anstrengend</target>
         <jms:reference-file line="25">/../../../../../../../../../vendor/runalyze/glossary/Resources/views/topics/rpe.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="f3de142306aee84fc052676a185ed5a086e49efd" resname="Very light" approved="yes">
@@ -569,6 +569,82 @@
       <trans-unit id="e89fc14b42df5604efababd678e65cfd5f158259" resname="likely the realm of elite world class runners">
         <source>likely the realm of elite world class runners</source>
         <target state="needs-review-translation">vermutlich der Bereich von Läufern der Weltklasse</target>
+      </trans-unit>
+      <trans-unit id="91d8255427019db603460b0305ebe8d4b439e11a" resname="Eddington number">
+        <source>Eddington number</source>
+        <target state="needs-review-translation">Eddingtonzahl</target>
+      </trans-unit>
+      <trans-unit id="f2414f0748b2b724feb114dd8b6b2ea908b878b6" resname="The Eddington number is the largest number E for which you covered at least E kilometers (or miles) on at least E days. An Eddington number of 50 means that you covered at least 50 kilometers on at least 50 days.">
+        <source>The Eddington number is the largest number E for which you covered at least E kilometers (or miles) on at least E days. An Eddington number of 50 means that you covered at least 50 kilometers on at least 50 days.</source>
+        <target state="needs-review-translation">Die Eddingtonzahl ist die größte Zahl E, für die du an mindestens E Tagen mindestens E Kilometer (oder Meilen) zurückgelegt hast. Eine Eddingtonzahl von 50 bedeutet, dass du an mindestens 50 Tagen mindestens 50 Kilometer geschafft hast.</target>
+      </trans-unit>
+      <trans-unit id="94a152fac091a027f468a645ec87eee95bbbd09f" resname="It is named after the astrophysicist Arthur Eddington, who used it for his bike rides and reached 84 miles in his lifetime. The number rewards consistency: every further step needs longer distances, and days below the new number no longer count.">
+        <source>It is named after the astrophysicist Arthur Eddington, who used it for his bike rides and reached 84 miles in his lifetime. The number rewards consistency: every further step needs longer distances, and days below the new number no longer count.</source>
+        <target state="needs-review-translation">Sie ist nach dem Astrophysiker Arthur Eddington benannt, der sie für seine Radtouren nutzte und im Laufe seines Lebens 84 Meilen erreichte. Die Zahl belohnt Beständigkeit: Jeder weitere Schritt braucht längere Strecken, und Tage unterhalb der neuen Zahl zählen nicht mehr mit.</target>
+      </trans-unit>
+      <trans-unit id="be76fe1023abe1b924b1e5aa3ea65830c3969730" resname="Runalyze adds up all activities of a sport on one day. In the same way it calculates the numbers for the duration in minutes, the elevation in meters (or feet) and the TRIMP. The numbers for kilometers and miles cannot be converted into each other.">
+        <source>Runalyze adds up all activities of a sport on one day. In the same way it calculates the numbers for the duration in minutes, the elevation in meters (or feet) and the TRIMP. The numbers for kilometers and miles cannot be converted into each other.</source>
+        <target state="needs-review-translation">Runalyze zählt alle Aktivitäten einer Sportart an einem Tag zusammen. Auf dieselbe Weise berechnet es die Zahlen für die Dauer in Minuten, den Anstieg in Metern (oder Fuß) und den TRIMP. Die Zahlen für Kilometer und Meilen lassen sich nicht ineinander umrechnen.</target>
+      </trans-unit>
+      <trans-unit id="aee1f8336219dd25962ff2a12863886e1ce9719c" resname="Best efforts">
+        <source>Best efforts</source>
+        <target state="needs-review-translation">Bestleistungen</target>
+      </trans-unit>
+      <trans-unit id="7d886ea78a1cf112e3843b4bdf2020c5d9d0274d" resname="The best efforts of an activity are its shortest times for fixed distances from 400 meters to the marathon, and its longest distances and highest average power for fixed durations from 30 seconds to 2 hours. They can be anywhere within the activity, so a fast section of a long run counts too.">
+        <source>The best efforts of an activity are its shortest times for fixed distances from 400 meters to the marathon, and its longest distances and highest average power for fixed durations from 30 seconds to 2 hours. They can be anywhere within the activity, so a fast section of a long run counts too.</source>
+        <target state="needs-review-translation">Die Bestleistungen einer Aktivität sind ihre kürzesten Zeiten für feste Distanzen von 400 Metern bis zum Marathon sowie ihre längsten Strecken und höchsten durchschnittlichen Leistungen für feste Dauern von 30 Sekunden bis 2 Stunden. Sie können überall in der Aktivität liegen, also zählt auch ein schneller Abschnitt eines langen Laufs.</target>
+      </trans-unit>
+      <trans-unit id="bdee7b765207ec4d7331ab70892d333f734227fb" resname="Together they form a curve that shows your strengths, from the sprint to the endurance. Comparing two periods shows where you have improved.">
+        <source>Together they form a curve that shows your strengths, from the sprint to the endurance. Comparing two periods shows where you have improved.</source>
+        <target state="needs-review-translation">Zusammen ergeben sie eine Kurve, die deine Stärken vom Sprint bis zur Ausdauer zeigt. Der Vergleich zweier Zeiträume zeigt, wo du dich verbessert hast.</target>
+      </trans-unit>
+      <trans-unit id="18e65967e714ca632aadcc5ec30a857f09978fb1" resname="Pauses count as time. Efforts faster than the world record are left out, because they result from GPS errors. Only measured power is used, no estimated one.">
+        <source>Pauses count as time. Efforts faster than the world record are left out, because they result from GPS errors. Only measured power is used, no estimated one.</source>
+        <target state="needs-review-translation">Pausen zählen als Zeit. Leistungen über dem Weltrekord werden ausgelassen, weil sie durch GPS-Fehler entstehen. Es zählt nur gemessene Leistung, keine geschätzte.</target>
+      </trans-unit>
+      <trans-unit id="f2c277bc2b8a4cc6614129f6daf8f62b0a684ff7" resname="Critical speed">
+        <source>Critical speed</source>
+        <target state="needs-review-translation">Critical Speed</target>
+      </trans-unit>
+      <trans-unit id="5868bce7cebedd5ff73d1931229f7ed20d2c578c" resname="The critical speed is the highest speed at which your metabolism still reaches a steady state. Below it you can run for a long time. Above it you can only cover a limited additional distance until you are exhausted, which is called D&#x27; and is the same for every speed.">
+        <source>The critical speed is the highest speed at which your metabolism still reaches a steady state. Below it you can run for a long time. Above it you can only cover a limited additional distance until you are exhausted, which is called D' and is the same for every speed.</source>
+        <target state="needs-review-translation">Die Critical Speed ist das höchste Tempo, bei dem dein Stoffwechsel noch ein Gleichgewicht erreicht. Darunter kannst du lange laufen. Darüber schaffst du bis zur Erschöpfung nur noch eine begrenzte zusätzliche Strecke, die D' heißt und für jedes Tempo gleich ist.</target>
+      </trans-unit>
+      <trans-unit id="036d9275d874b089184dd06b5ce579ddf24c51c3" resname="Distance = D&#x27; + critical speed × time">
+        <source>Distance = D' + critical speed × time</source>
+        <target state="needs-review-translation">Strecke = D' + Critical Speed × Zeit</target>
+      </trans-unit>
+      <trans-unit id="fb827a79139dafcecbf5ba48db399410aafcae30" resname="Runalyze calculates it as the slope of the line through your best times over 400 m, 800 m and 5 km. These three distances predicted the marathon time best in a study with the training data of 25,000 recreational runners, who ran the marathon at about 85 % of their critical speed on average. As in the study, the times are converted to a flat course.">
+        <source>Runalyze calculates it as the slope of the line through your best times over 400 m, 800 m and 5 km. These three distances predicted the marathon time best in a study with the training data of 25,000 recreational runners, who ran the marathon at about 85 % of their critical speed on average. As in the study, the times are converted to a flat course.</source>
+        <target state="needs-review-translation">Runalyze berechnet sie als Steigung der Geraden durch deine Bestzeiten über 400 m, 800 m und 5 km. Diese drei Distanzen sagten in einer Studie mit den Trainingsdaten von 25.000 Freizeitläufern die Marathonzeit am besten voraus. Im Mittel liefen sie den Marathon mit etwa 85 % ihrer Critical Speed. Wie in der Studie werden die Zeiten auf eine flache Strecke umgerechnet.</target>
+      </trans-unit>
+      <trans-unit id="e021219803576de0a87c19ffdf6ad74810e9f62c" resname="The value shows a trend and not a measured threshold, because it is only right if you ran all three distances at your limit. Without fast sections over 400 m and 800 m it is close to your pace over 5 km. A few fast intervals make it more meaningful.">
+        <source>The value shows a trend and not a measured threshold, because it is only right if you ran all three distances at your limit. Without fast sections over 400 m and 800 m it is close to your pace over 5 km. A few fast intervals make it more meaningful.</source>
+        <target state="needs-review-translation">Der Wert zeigt einen Trend und keine gemessene Schwelle, denn er stimmt nur, wenn du alle drei Distanzen am Limit gelaufen bist. Ohne schnelle Abschnitte über 400 m und 800 m liegt er nahe an deinem Tempo über 5 km. Ein paar schnelle Intervalle machen ihn aussagekräftiger.</target>
+      </trans-unit>
+      <trans-unit id="2d0e3bdd24245f58ede2e18931e9783bdf2794b4" resname="Grade adjusted pace">
+        <source>Grade adjusted pace</source>
+        <target state="needs-review-translation">Steigungsbereinigtes Tempo</target>
+      </trans-unit>
+      <trans-unit id="929fe48618fc334bd0c48846b6f93b85abbdc97f" resname="The grade adjusted pace is the pace on a flat course that would be as strenuous as your pace uphill or downhill. So it is faster than your real pace uphill and slower downhill, and runs on hilly and flat courses can be compared.">
+        <source>The grade adjusted pace is the pace on a flat course that would be as strenuous as your pace uphill or downhill. So it is faster than your real pace uphill and slower downhill, and runs on hilly and flat courses can be compared.</source>
+        <target state="needs-review-translation">Das steigungsbereinigte Tempo ist das Tempo auf einer flachen Strecke, das so anstrengend wäre wie dein Tempo bergauf oder bergab. Bergauf ist es also schneller als dein echtes Tempo und bergab langsamer. So lassen sich Läufe auf hügeligen und flachen Strecken vergleichen.</target>
+      </trans-unit>
+      <trans-unit id="43cd779b9699fb741f9983e3415a4f05c6dfbe15" resname="Runalyze uses the energy cost C of running that Minetti et al. measured for the gradient i between -0.45 and 0.45:">
+        <source>Runalyze uses the energy cost C of running that Minetti et al. measured for the gradient i between -0.45 and 0.45:</source>
+        <target state="needs-review-translation">Runalyze nutzt die Energiekosten C des Laufens, die Minetti et al. für die Steigung i zwischen -0,45 und 0,45 gemessen haben:</target>
+      </trans-unit>
+      <trans-unit id="b824801eaa00a947cb30fc31c37eaef461b2ef9c" resname="GAP = pace × (3.6 / C(i))">
+        <source>GAP = pace × (3.6 / C(i))</source>
+        <target state="needs-review-translation">GAP = Tempo × (3,6 / C(i))</target>
+      </trans-unit>
+      <trans-unit id="cb73363bfb268ee489685fe118ed054975519d96" resname="The exponent weakens the adjustment and is not part of the study. For example, a pace of 5:00/km on a climb of 5 % becomes 4:01/km.">
+        <source>The exponent weakens the adjustment and is not part of the study. For example, a pace of 5:00/km on a climb of 5 % becomes 4:01/km.</source>
+        <target state="needs-review-translation">Der Exponent schwächt die Umrechnung ab und stammt nicht aus der Studie. Aus einem Tempo von 5:00/km bei 5 % Steigung werden zum Beispiel 4:01/km.</target>
+      </trans-unit>
+      <trans-unit id="f4fdb4c2bf2ca83d5bd291c735486bacc4182321" resname="Downhill the value is less reliable: in downhill races, runners were much slower than their energy cost would have allowed. The surface, the wind and errors of the elevation data are not taken into account.">
+        <source>Downhill the value is less reliable: in downhill races, runners were much slower than their energy cost would have allowed. The surface, the wind and errors of the elevation data are not taken into account.</source>
+        <target state="needs-review-translation">Bergab ist der Wert weniger zuverlässig: In Bergabrennen waren die Läufer viel langsamer, als es ihr Energieverbrauch erlaubt hätte. Untergrund, Wind und Fehler der Höhendaten bleiben unberücksichtigt.</target>
       </trans-unit>
     </body>
   </file>
