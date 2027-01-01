@@ -1178,6 +1178,46 @@
         <source>probably above the aerobic threshold or not enough endurance</source>
         <target state="needs-review-translation">wahrscheinlich über der aeroben Schwelle oder zu wenig Ausdauer</target>
       </trans-unit>
+      <trans-unit id="eb63cc1dcc7224cbd9135887dbe505b80526b944" resname="The chart on the page of an activity shows the decoupling and the change of the heart rate over time. Both are moving averages over about ten minutes and are compared with the average of the first half. The horizontal lines are the averages of both halves, the dotted line is the limit for strong endurance. Comparing both curves shows the cause:">
+        <source>The chart on the page of an activity shows the decoupling and the change of the heart rate over time. Both are moving averages over about ten minutes and are compared with the average of the first half. The horizontal lines are the averages of both halves, the dotted line is the limit for strong endurance. Comparing both curves shows the cause:</source>
+        <target state="needs-review-translation">Das Diagramm auf der Seite einer Aktivität zeigt die Entkopplung und die Veränderung der Herzfrequenz im Verlauf. Beides sind gleitende Mittelwerte über etwa zehn Minuten, verglichen mit dem Durchschnitt der ersten Hälfte. Die waagerechten Linien sind die Durchschnitte beider Hälften, die gepunktete Linie ist die Grenze für eine starke Ausdauer. Der Vergleich beider Kurven zeigt die Ursache:</target>
+      </trans-unit>
+      <trans-unit id="07c83b93abf0b3e27a0cdff87660d5bd4d44c60e" resname="Curves">
+        <source>Curves</source>
+        <target state="needs-review-translation">Kurven</target>
+      </trans-unit>
+      <trans-unit id="19cd7d185cfd95a703e62d43597e9ae28e0646e5" resname="Meaning">
+        <source>Meaning</source>
+        <target state="needs-review-translation">Bedeutung</target>
+      </trans-unit>
+      <trans-unit id="430d5ef7c596c8d5fc1604aeeff317348405f999" resname="Both rise equally">
+        <source>Both rise equally</source>
+        <target state="needs-review-translation">Beide steigen gleich stark</target>
+      </trans-unit>
+      <trans-unit id="75de130dad120a9370e3ad37a743e9ee59530a97" resname="Your heart rate rises, but you keep up your pace or power.">
+        <source>Your heart rate rises, but you keep up your pace or power.</source>
+        <target state="needs-review-translation">Deine Herzfrequenz steigt, aber du hältst Tempo oder Leistung.</target>
+      </trans-unit>
+      <trans-unit id="c9f050653e4f7342b332afa322ae97a39221b358" resname="The decoupling is above the heart rate">
+        <source>The decoupling is above the heart rate</source>
+        <target state="needs-review-translation">Die Entkopplung liegt über der Herzfrequenz</target>
+      </trans-unit>
+      <trans-unit id="27a61bdf3f0a5afc813a3f91f7e05b72884e7df4" resname="You are also slower or have less power than in the first half.">
+        <source>You are also slower or have less power than in the first half.</source>
+        <target state="needs-review-translation">Du bist außerdem langsamer oder leistest weniger als in der ersten Hälfte.</target>
+      </trans-unit>
+      <trans-unit id="2f5cbd1efb3701a3bb7d23d89e1dcffef5b8c98e" resname="The decoupling is below the heart rate">
+        <source>The decoupling is below the heart rate</source>
+        <target state="needs-review-translation">Die Entkopplung liegt unter der Herzfrequenz</target>
+      </trans-unit>
+      <trans-unit id="7985727f15f67cc931265c464b78ae0e4a425212" resname="You are faster or have more power than in the first half. This explains a part of the higher heart rate.">
+        <source>You are faster or have more power than in the first half. This explains a part of the higher heart rate.</source>
+        <target state="needs-review-translation">Du bist schneller oder leistest mehr als in der ersten Hälfte. Das erklärt einen Teil der höheren Herzfrequenz.</target>
+      </trans-unit>
+      <trans-unit id="85b6c99845c44ce1ffc98ed7a790eec421bc7172" resname="The first minutes are often far below zero, because the heart rate needs time to rise at the start.">
+        <source>The first minutes are often far below zero, because the heart rate needs time to rise at the start.</source>
+        <target state="needs-review-translation">Die ersten Minuten liegen oft deutlich unter null, weil die Herzfrequenz zu Beginn Zeit zum Ansteigen braucht.</target>
+      </trans-unit>
       <trans-unit id="946a24006212ba7037da90e04de12165110c3fbb" resname="The value is only meaningful for long and steady activities. Therefore Runalyze shows it from 60 minutes and only if the variability index (normalized divided by average power or speed) is at most 1.05. Heat or a fast finish still change it. For runs, Runalyze uses the grade adjusted pace, so that hills have less influence, for other sports the measured power. These limits come from coaching experience and not from research.">
         <source>The value is only meaningful for long and steady activities. Therefore Runalyze shows it from 60 minutes and only if the variability index (normalized divided by average power or speed) is at most 1.05. Heat or a fast finish still change it. For runs, Runalyze uses the grade adjusted pace, so that hills have less influence, for other sports the measured power. These limits come from coaching experience and not from research.</source>
         <target state="needs-review-translation">Der Wert ist nur bei langen und gleichmäßigen Aktivitäten aussagekräftig. Deshalb zeigt Runalyze ihn ab 60 Minuten und nur, wenn der Variabilitätsindex (normalisierte geteilt durch durchschnittliche Leistung oder Geschwindigkeit) höchstens 1,05 beträgt. Hitze oder ein schnelles Ende verändern ihn trotzdem. Bei Läufen nutzt Runalyze das steigungsbereinigte Tempo, damit Hügel weniger Einfluss haben, bei anderen Sportarten die gemessene Leistung. Die Grenzen stammen aus der Trainingspraxis und nicht aus der Forschung.</target>
